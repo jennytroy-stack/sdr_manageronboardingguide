@@ -17,7 +17,7 @@ header button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius
 header button:hover{background:rgba(255,255,255,.28)}
 #menu{display:none}
 .topnav{display:flex;gap:4px}.topnav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:7px 14px;border-radius:6px}.topnav a:hover{background:rgba(255,255,255,.2)}.topnav a.on{background:rgba(255,255,255,.28)}
-.shell{display:flex;max-width:1500px;margin:0 auto}
+.shell{display:flex;max-width:none;margin:0}
 #side{width:310px;flex:none;position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;background:#fff;border-right:1px solid var(--line);padding:14px 12px 40px}
 #q{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px;margin-bottom:10px}
 .grp{margin:14px 0 4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 8px}
@@ -39,9 +39,9 @@ header button:hover{background:rgba(255,255,255,.28)}
 .trk .kids{display:none;padding-left:10px}
 .trk.open .kids{display:block}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
-#main{flex:1;min-width:0;padding:28px 32px 80px}
+#main{flex:1;min-width:0;padding:28px 36px 80px}
 article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:36px 48px 48px;max-width:58rem;margin:0 auto;border-top:5px solid var(--accent)}
-#outline{width:230px;flex:none;position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;padding:28px 12px;font-size:12.5px}
+#outline{display:none!important;width:230px;flex:none;position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;padding:28px 12px;font-size:12.5px}
 #outline b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
 #outline a{display:block;color:var(--muted);text-decoration:none;padding:2px 0 2px 8px;border-left:2px solid transparent;line-height:1.35;margin-bottom:2px}
 #outline a.h3{padding-left:20px;font-size:12px}
@@ -132,7 +132,7 @@ ul.tasks>li.done>strong:first-of-type{text-decoration:line-through}
 @media print{ul.tasks>li>input.tick{appearance:auto}}
 ul.tasks>li.notask{border:0;background:none;padding:4px 0;margin:6px 0}
 
-article{font-size:14.5px;line-height:1.55;padding:30px 44px 44px;max-width:62rem}
+article{font-size:14.5px;line-height:1.55;padding:30px 48px 44px;max-width:1500px}
 article p{margin:.55em 0}
 article li{margin:.2em 0}
 article ul,article ol{padding-left:1.3em;margin:.5em 0}
@@ -224,7 +224,7 @@ details.course .dc>h3:first-child,details.course .dc>p:first-child{margin-top:.8
 @media print{header,#side,#outline,.pn,.rev{display:none}body{background:#fff}article{border:0;padding:0}#main{padding:0}}
 </style></head>
 <body>
-<header><button id="menu" aria-label="Toggle navigation">☰</button><div class="brand" onclick="location.hash='#/'"><img id="logo" alt="Trimble"><span>SDR Manager Onboarding Playbook<small>AECO</small></span></div><div class="sp"></div><nav class="topnav"><a href="#/">Home</a><a href="#/menu" id="topmenu">Menu</a></nav><button onclick="window.print()">Print page</button></header>
+<header><button id="menu" aria-label="Toggle navigation">☰</button><div class="brand" onclick="location.hash='#/'"><img id="logo" alt="Trimble"><span>AECO SDR Manager Onboarding Playbook</span></div><div class="sp"></div><nav class="topnav"><a href="#/">Home</a><a href="#/menu" id="topmenu">Menu</a></nav><button onclick="window.print()">Print page</button></header>
 <div class="shell"><nav id="side"></nav><div id="main"><article id="page"></article></div><aside id="outline"></aside></div>
 <div id="tpls" hidden>
 <template id="t-overview"><p class="lead">As a leader within Trimble’s SDR Organization, your direct involvement in your new hire's first few weeks is the strongest predictor of their long-term success.</p>
@@ -6241,10 +6241,17 @@ Roleplaying Guide</u></a></p>
 <ul>
 <li><strong>Workspace Orientation:</strong> Confirm they know where their desk (physical or virtual) is located and ensure their workspace and tools are ready.</li>
 <li><strong>First-Day Team Introduction:</strong> Introduce them to the broader team first thing in the morning on Day 1, sharing their <a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1jPwNXDxB_TTYhXB4Vzyi9uaKhjl3xzrkxnbuQbwZhpA/edit?slide=id.g13ff4f4887a_0_1858#slide=id.g13ff4f4887a_0_1858">team bio</a> (if completed).</li>
+<li><strong>Team Bio Slide:</strong> Make sure they add their team bio slide to the <a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1jPwNXDxB_TTYhXB4Vzyi9uaKhjl3xzrkxnbuQbwZhpA/edit">AECO SDR Bios deck</a> (they can request access with their Trimble email address). The deck's action plan for the SDR:
+<ul>
+<li><strong>Copy the template:</strong> create a copy of the template on slide 4 and move it to their team's spot in the deck.</li>
+<li><strong>Add the basics:</strong> name, role, location, professional background, and hobbies outside of work.</li>
+<li><strong>Curate the cool stuff:</strong> add pictures of their hobbies, family, pets, sports teams, or anything else they want to share with the team.</li>
+<li><strong>Join the master deck:</strong> add the completed slide to the main presentation.</li>
+</ul></li>
 <li><strong>Team Communication Setup:</strong> Add them to all relevant team communication channels in Google Chat and add them to the <a target="_blank" rel="noopener" href="https://groups.google.com/a/trimble.com/g/sdr-americas-ug/members">Americas SDR email distribution list</a>.</li>
 <li><strong>SDR Mentor Pairing:</strong> Introduce them directly to their assigned SDR team mentor for peer support.</li>
 <li><strong>Onboarding Document Organization:</strong> Create folder for your SDR inside of the <a target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/11U7ZgSEIYM09WCAnRuWYquaYsxsthPNR?usp=drive_link">New Hire OB - Tracking &amp; Assignments</a> and share it with them. This is where their tracking sheet (explained below), assignments for your review, and assessment information will be housed. Naming convention for folder: <strong>LastName_FirstName</strong></li>
-<li><strong>Onboarding Tracking Sheet Setup:</strong> Create a copy of the <strong>SDR Onboarding Tracking Sheet</strong> to map out their journey <em>(select the appropriate tracking sheet below)</em>. Ensure it is saved in their LastName_FirstName <strong>Onboarding Folder</strong> and pinned to your 1:1 Google Chat. Keeping it in a shared space gives you both daily, real-time visibility into milestone completions, activity scores, and practical drill logs so everyone stays aligned.</li>
+<li><strong>Onboarding Tracking Sheet Setup:</strong> Create a copy of the <strong>SDR Onboarding Tracking Sheet</strong> to map out their journey <em>(select the appropriate tracking sheet below)</em>. Ensure it is saved in their newly created folder in <a target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/11U7ZgSEIYM09WCAnRuWYquaYsxsthPNR?usp=drive_link">New Hire OB - Tracking &amp; Assignments</a> and pinned to your 1:1 Google Chat. Keeping it in a shared space gives you both daily, real-time visibility into milestone completions, activity scores, and practical drill logs so everyone stays aligned.</li>
 <li><strong>1:1 Check-In Cadence:</strong> Schedule recurring 30–45 minute daily manager end of day check-ins for their first two weeks to review progress, answer questions, and address roadblocks. If there are more than 2 SDRs joining the team on the same day, create one meeting for all of you.</li>
 </ul>
 <h3>Tracking sheet templates</h3>
@@ -11965,7 +11972,7 @@ const TRACKS={
  outbound:{name:'Outbound',color:'#a65f00',desc:'Cold market engineering (New Logo)'}
 };
 const WEEKS={
- w1:{name:'Week 1',sub:'Foundations & Industry Context',blurb:'Modules 1–4 and Day 4 team-specific checkpoint.'},
+ w1:{name:'Week 1',sub:'Foundations & Industry Context',blurb:'Intro to Trimble, the construction landscape & personas, your role, and the sales team structure.'},
  w2:{name:'Week 2',sub:'Technical Stack & Role Execution',blurb:'Prospecting, Salesforce, ZoomInfo, LinkedIn, Gong and handoff.'},
  w3:{name:'Week 3',sub:'Role Track & Lead Conversion Certification',blurb:'Role-based training plus the lead conversion certification.'},
  w4:{name:'Week 4',sub:'Role Track Wrap-up',blurb:'Role-track courses, final roleplay assessment, floor activation and graduation.'}
@@ -12418,7 +12425,7 @@ function homeHtml(){
 function trackHome(tr){
  const t=TRACKS[tr];
  let h='<div class="crumb"><span class="pill">'+t.name+' SDR</span></div><h1>'+t.name+' SDR Onboarding Plan</h1><p>'+t.desc+'. Work through the four weeks in order; the shared Get Started guidance applies to every team.</p><div class="cards">';
- ['w1','w2','w3','w4'].forEach(w=>{const pg=PAGES[tr+'/'+w];h+='<a class="card" style="--c:'+t.color+'" href="#/'+tr+'/'+w+'"><h3>'+WEEKS[w].name+(pg.soon?' <span class="tag" style="float:right">Track training to come</span>':pg.partial?' <span class="tag" style="float:right">Courses 1–3 ready</span>':'')+'</h3><p><b>'+WEEKS[w].sub+'</b></p><p>'+WEEKS[w].blurb+'</p></a>'});
+ ['w1','w2','w3','w4'].forEach(w=>{const pg=PAGES[tr+'/'+w];h+='<a class="card" style="--c:'+t.color+'" href="#/'+tr+'/'+w+'"><h3>'+WEEKS[w].name+(pg.soon?' <span class="tag" style="float:right">Track training to come</span>':pg.partial?' <span class="tag" style="float:right">'+pg.partial+'</span>':'')+'</h3><p><b>'+WEEKS[w].sub+'</b></p><p>'+WEEKS[w].blurb+'</p></a>'});
  h+='</div><h2>Get started</h2><div class="cards">'+START.map(([k,x])=>'<a class="card" href="#/start/'+k+'"><h3>'+esc(x)+'</h3></a>').join('')+'</div>';
  return h;
 }
