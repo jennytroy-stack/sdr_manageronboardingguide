@@ -175,6 +175,7 @@ li.asg ol.parts>li::before{content:counter(pt);position:absolute;left:9px;top:6p
 li.asg ul.plain{margin:.2em 0 .2em;padding-left:1.2em}li.asg ul.plain li{margin:.15em 0}
 li.asg .asg-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:4px 24px}
 li.asg .asg-note{background:#fff6e5;border-left:4px solid #fbad26;border-radius:6px;padding:7px 12px;margin:.8em 0 .2em;font-size:.92rem}
+.wrapbox p{margin:0 0 .8em}.wrapbox p:last-child{margin-bottom:0}.cue{display:inline-block;background:#fff6e5;border:1px solid #f3d9a4;border-radius:14px;padding:3px 14px;font-size:.88rem;margin:.6em 0 0}
 .steps{margin:1em 0}.mintro{color:var(--muted);margin:.2em 0 1.2em}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;align-items:start}
 .mcol{border:1px solid var(--line);border-top:4px solid var(--c,var(--blue));border-radius:10px;padding:14px 16px 12px;background:#fff}
@@ -11998,9 +11999,9 @@ Object.keys(TRACKS).forEach(tr=>{
  const d4='Day 4 differs by team. You are viewing the <b>'+tn+'</b> version. '+Object.keys(TRACKS).filter(x=>x!==tr).map(x=>'<a href="#/'+x+'/w1/m4">'+TRACKS[x].name+' version</a>').join(' · ');
  const w1subs=[
   {key:'ov',label:'Manager Overview',title:'Week 1 Manager Overview: Guiding Foundations, Industry Context & Strategy',parts:[{t:'w1_ov'}]},
-  {key:'m1',label:'Module 1 · Welcome to Trimble',title:'Module 1: Welcome to Trimble',parts:[{t:'w1_m1'}]},
-  {key:'m2',label:'Module 2 · Foundations & Industry',title:'Module 2: Foundations & Industry Context',parts:[{t:'w1_m2'}]},
-  {key:'m3',label:'Module 3 · SDR Execution',title:'Module 3: SDR Execution: From Prospect to Pipeline',parts:[{t:'w1_m3'}]},
+  {key:'m1',label:'Welcome to Trimble',title:'Module 1: Welcome to Trimble',parts:[{t:'w1_m1'}]},
+  {key:'m2',label:'Foundations & Industry',title:'Module 2: Foundations & Industry Context',parts:[{t:'w1_m2'}]},
+  {key:'m3',label:'SDR Execution',title:'Module 3: SDR Execution: From Prospect to Pipeline',parts:[{t:'w1_m3'}]},
   {key:'m4',label:'Sales Org & Territory Assignment',title:'Module 4: Structure of the Sales Organization at Trimble',parts:[{t:'w1_m4'},{h:'Day 4 · Manager Checkpoint: '+tn+' Track'},tr==='ops'?{soon:tn+' Track · Day 4 Manager Checkpoint'}:{t:'v_'+tr}]},
   {key:'cap',label:'Week 1 Capstone & AE Sign-Off',title:'Week 1 Capstone: Manager Checkpoint & AE Sign-Off',parts:[{t:'w1_cap'}]}];
  add(tr+'/w1',{title:'Week 1 · '+WEEKS.w1.sub,track:tr,week:'w1',crumb:tn,subs:w1subs,parts:[{intro:'Week 1 builds foundations and industry context. The Day 4 checkpoint (in Module 4) is specific to the '+tn+' team.'}]});
@@ -12069,7 +12070,7 @@ function sidebar(cur){
    const lab=WEEKS[w].name+' · '+WEEKS[w].sub.split(' & ')[0];
    if(pg.subs){const op=OPENW[id]??(cur===id||cur.startsWith(id+'/'));
     h+='<div class="wk'+(op?' open':'')+'" data-w="'+id+'"><a class="navlink'+(cur===id?' on':'')+'" href="#/'+id+'">'+esc(lab)+'<span class="car2" data-car="1">▶</span></a><div class="wkids">';
-    pg.subs.forEach(s=>{h+=link(id+'/'+s.key,s.label,cur,s.tag||'')});
+    pg.subs.filter(s=>!s.hide).forEach(s=>{h+=link(id+'/'+s.key,s.label,cur,s.tag||'')});
     h+='</div></div>';}
    else h+=link(id,lab,cur,pg.soon?'To come':'');
   });
@@ -12122,8 +12123,8 @@ function render(){
     else{const d=document.createElement('div');d.appendChild(T(x.t).content.cloneNode(true));a.appendChild(d)}
    }
   });
-  sideBySide(a);fixBoxes(a);roadmap(a);sections(a);lotables(a);vbank(a);tbold(a);boldfix(a);relabel(a);redflags(a);checklists(a,cur);
-  if(p.subs){const w=document.createElement('div');w.innerHTML='<h2>'+(p.track?'In this week':'In this section')+'</h2><div class="cards">'+p.subs.map(s=>'<a class="card" style="--c:'+(p.track?TRACKS[p.track].color:'#0063a3')+'" href="#/'+cur+'/'+s.key+'"><h3>'+esc(s.title)+(s.tag?' <span class="tag" style="float:right">'+s.tag+'</span>':'')+'</h3>'+(s.badge?'<p>'+esc(s.badge)+'</p>':'')+'</a>').join('')+'</div>';a.appendChild(w)}
+  wrapup(a);sideBySide(a);fixBoxes(a);roadmap(a);sections(a);lotables(a);vbank(a);tbold(a);boldfix(a);relabel(a);redflags(a);checklists(a,cur);
+  if(p.subs){const w=document.createElement('div');w.innerHTML='<h2>'+(p.track?'In this week':'In this section')+'</h2><div class="cards">'+p.subs.filter(s=>!s.hide).map(s=>'<a class="card" style="--c:'+(p.track?TRACKS[p.track].color:'#0063a3')+'" href="#/'+cur+'/'+s.key+'"><h3>'+esc(s.title)+(s.tag?' <span class="tag" style="float:right">'+s.tag+'</span>':'')+'</h3>'+(s.badge?'<p>'+esc(s.badge)+'</p>':'')+'</a>').join('')+'</div>';a.appendChild(w)}
   if(a.querySelector('details.course')){const f=a.querySelector('details.course');const c=document.createElement('div');c.className='ctl';c.innerHTML='<button id="ea">Expand all</button><button id="ca">Collapse all</button>';f.parentNode.insertBefore(c,f);c.querySelector('#ea').onclick=()=>a.querySelectorAll('details.course').forEach(d=>d.open=true);c.querySelector('#ca').onclick=()=>a.querySelectorAll('details.course').forEach(d=>d.open=false)}
   a.insertAdjacentHTML('beforeend',footer(cur));
   const rc=a.querySelector('#rv');if(rc)rc.onchange=e=>{REV[cur]=e.target.checked;if(!e.target.checked)delete REV[cur];saveRev();sidebar(cur)};
@@ -12315,7 +12316,7 @@ function fixBoxes(root){
 }
 
 function boldfix(root){
- const L=/^\s*(Manager\s+Prompt|Expected\s+Baseline|Ideal\s+Baseline|What\s+to\s+Listen)/i;
+ const L=/^\s*(Manager\s+(?:Closing\s+|Assessment\s+Reveal\s+)?Prompt|Expected\s+Baseline|Ideal\s+Baseline|What\s+to\s+Listen)/i;
  const un=el=>el.querySelectorAll('strong,b').forEach(s=>{if(!L.test(s.textContent))s.replaceWith(...s.childNodes)});
  root.querySelectorAll('th.pcell,td.pcell,th.wcell,td.wcell').forEach(c=>{c.classList.add('pw');un(c);
   const p=c.querySelector('p')||c;const f=p.firstChild;
@@ -12370,6 +12371,27 @@ function redflags(root){
   c.classList.add('rflag');
  });
 }
+
+function wrapup(root){
+ root.querySelectorAll('h3').forEach(h=>{
+  if(!/Checkpoint\s+Wrap-Up\s*&?\s*(amp;)?\s*Deliver/i.test(h.textContent))return;
+  const els=[];let n=h.nextElementSibling;while(n&&!/^H[1-6]$/.test(n.tagName)&&!n.classList.contains('secbar')){els.push(n);n=n.nextElementSibling}
+  const tx=e=>e.textContent.trim().replace(/\s+/g,' ');
+  const iC=els.findIndex(e=>e.tagName==='P'&&/^Manager Closing Prompt/i.test(tx(e)));
+  const iR=els.findIndex(e=>e.tagName==='P'&&/^Manager Assessment Reveal Prompt/i.test(tx(e)));
+  const iA=els.findIndex(e=>e.tagName==='P'&&/^Manager Action Item/i.test(tx(e)));
+  if(iC<0||iR<0||iA<0||!(iC<iR&&iR<iA))return;
+  const mk=(num,title,nodes)=>{const s=document.createElement('div');s.className='step';s.innerHTML='<div class="sn">'+num+'</div><div class="sb"><h4>'+title+'</h4></div>';nodes.forEach(x=>s.lastChild.appendChild(x));return s};
+  const box=ps=>{const d=document.createElement('div');d.className='pc wrapbox';ps.forEach(p=>d.appendChild(p));return d};
+  const cueP=els.slice(iC+1,iR);
+  const s1n=[box([els[iC]])];cueP.forEach(c=>{c.classList.add('cue');s1n.push(c)});
+  const s2n=[box(els.slice(iR,iA))];
+  const s3n=els.slice(iA);
+  const wrap=document.createElement('div');wrap.className='steps';
+  wrap.appendChild(mk(1,'Closing reflection',s1n));wrap.appendChild(mk(2,'Reveal the final assessment',s2n));wrap.appendChild(mk(3,'Send the preparation guide',s3n));
+  h.after(wrap);
+ });
+}
 function finish(){
  document.querySelectorAll('.topnav a').forEach(x=>x.classList.toggle('on',(x.id==='topmenu')===(location.hash==='#/menu')&&(location.hash==='#/menu'||(x.textContent==='Home'&&(location.hash===''||location.hash==='#/'||location.hash==='#')))));
  window.scrollTo(0,0);$('#side').classList.remove('show');
@@ -12403,7 +12425,7 @@ function menuHtml(){
   ['w1','w2','w3','w4'].forEach(w=>{
    const pg=PAGES[tr+'/'+w];if(!pg)return;
    const lab=WEEKS[w].name+' · '+WEEKS[w].sub.split(' & ')[0];
-   if(pg.subs)h+=grp('',lab,[['#/'+tr+'/'+w,'Week overview']].concat(pg.subs.map(s=>['#/'+tr+'/'+w+'/'+s.key,s.label])));
+   if(pg.subs)h+=grp('',lab,[['#/'+tr+'/'+w,'Week overview']].concat(pg.subs.filter(s=>!s.hide).map(s=>['#/'+tr+'/'+w+'/'+s.key,s.label])));
    else h+='<a class="mlink" href="#/'+tr+'/'+w+'">'+esc(lab)+(pg.soon?' <span class="tag">To come</span>':'')+'</a>';
   });
   h+='</div>';
