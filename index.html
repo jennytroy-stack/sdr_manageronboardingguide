@@ -9,7 +9,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.65 "Open Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
 header{position:sticky;top:0;z-index:20;height:60px;background:var(--tblue);color:#fff;display:flex;align-items:center;gap:14px;padding:0 20px;border-bottom:4px solid var(--yellow)}
-header .brand{font-weight:700;letter-spacing:.2px;cursor:pointer;display:flex;align-items:center;gap:12px}
+header .brand{font-weight:700;letter-spacing:.2px;cursor:pointer;display:flex;align-items:center;gap:32px}
 header .brand img{height:26px;display:none}header .brand img.has{display:block}
 header .brand small{font-weight:400;opacity:.8;margin-left:8px}
 header .sp{flex:1}
@@ -165,6 +165,16 @@ th.pw,td.pw{font-weight:400!important;color:var(--ink)!important}
 .rdesc{font-size:.88rem;line-height:1.5;color:var(--ink);font-style:italic}
 
 
+li.asg .asg-t{font-weight:700;font-size:1rem;color:var(--blue);margin-bottom:.2em}
+li.asg .asg-t a{color:var(--blue)}
+li.asg .asg-sum{margin:.2em 0 .6em}
+li.asg .asg-lab{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:.8em 0 .3em}
+li.asg ol.parts{list-style:none;counter-reset:pt;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 12px}
+li.asg ol.parts>li{counter-increment:pt;background:#f1f6fb;border:1px solid #dbe8f3;border-radius:8px;padding:6px 10px 6px 36px;position:relative;font-size:.9rem;margin:0}
+li.asg ol.parts>li::before{content:counter(pt);position:absolute;left:9px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--blue);color:#fff;font-size:.72rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+li.asg ul.plain{margin:.2em 0 .2em;padding-left:1.2em}li.asg ul.plain li{margin:.15em 0}
+li.asg .asg-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:4px 24px}
+li.asg .asg-note{background:#fff6e5;border-left:4px solid #fbad26;border-radius:6px;padding:7px 12px;margin:.8em 0 .2em;font-size:.92rem}
 .steps{margin:1em 0}.mintro{color:var(--muted);margin:.2em 0 1.2em}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;align-items:start}
 .mcol{border:1px solid var(--line);border-top:4px solid var(--c,var(--blue));border-radius:10px;padding:14px 16px 12px;background:#fff}
@@ -192,6 +202,7 @@ th.pw,td.pw{font-weight:400!important;color:var(--ink)!important}
 .ovgrid{display:grid;gap:12px;margin:.8em 0 1em}.ovgrid.three{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}.ovgrid.two{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .ovcard{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:12px 16px;background:#fff}
 .ovcard h4{margin:.1em 0 .4em!important;font-size:1rem;color:var(--ink)}.ovcard p{margin:.3em 0 0;font-size:.92rem}
+.ovcard{position:relative}.ovsoon{position:absolute;top:10px;right:12px;background:#fbad26;color:#252a2e;font-size:.7rem;font-weight:700;border-radius:10px;padding:2px 10px}
 .ovk{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:.2em}
 .ovcard.trk-in{border-top-color:#0063a3}.ovcard.trk-cu{border-top-color:#2f7d32}.ovcard.trk-ou{border-top-color:#a65f00}.ovcard.trk-op{border-top-color:#6b4aa0}
 .trk-in .ovk{color:#0063a3}.trk-cu .ovk{color:#2f7d32}.trk-ou .ovk{color:#a65f00}.trk-op .ovk{color:#6b4aa0}
@@ -6195,9 +6206,9 @@ Roleplaying Guide</u></a></p>
 <p>During the final week of training, you will guide your new hire through one of these four specialized execution playbooks based on their specific seat.</p>
 <div class="ovgrid two">
 <div class="ovcard trk-in"><div class="ovk">Inbound Track</div><h4>"Speed-to-Lead" &amp; Intent Mapping</h4><p>Focused on high-velocity qualification, analyzing incoming active intent signals, and separating high-intent buyers from low-intent looky-loos.</p></div>
-<div class="ovcard trk-cu"><div class="ovk">Customer Track</div><h4>Whitespace Mining &amp; Cross-Sell</h4><p>Revolved around looking inward at active customer accounts, identifying unpenetrated internal departments, and leveraging current user adoption to anchor warm outbound wedges.</p></div>
+<div class="ovcard trk-cu"><div class="ovk">Customer Track</div><span class="ovsoon">Coming soon!</span><h4>Whitespace Mining &amp; Cross-Sell</h4><p>Revolved around looking inward at active customer accounts, identifying unpenetrated internal departments, and leveraging current user adoption to anchor warm outbound wedges.</p></div>
 <div class="ovcard trk-ou"><div class="ovk">Outbound Track</div><h4>Cold Market Engineering</h4><p>Built for pure pipeline creation from absolute zero, utilizing the full TAM-to-SOM framework, mapping regional project pipelines, and running structured multi-channel sequences.</p></div>
-<div class="ovcard trk-op"><div class="ovk">O&amp;PS Track</div><h4>Owners &amp; Public Sector</h4><p>Tailored for the unique procurement cycles, compliance standards, and specialized persona hierarchies found within government, infrastructure, and asset-owner segments.</p></div>
+<div class="ovcard trk-op"><div class="ovk">O&amp;PS Track</div><span class="ovsoon">Coming soon!</span><h4>Owners &amp; Public Sector</h4><p>Tailored for the unique procurement cycles, compliance standards, and specialized persona hierarchies found within government, infrastructure, and asset-owner segments.</p></div>
 </div>
 <h3>Pacing &amp; Tracking</h3>
 <div class="note">The onboarding curriculum is rigorous but digestible. Your SDR should be operating at a pace of <strong>2-3 modules per day</strong>. To help you maintain visibility into their journey, you have been provided with an accompanying <a target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/18znf-tRmtS8HfCUeJWwyB6jQ6xyKS1bz"><strong>Onboarding Tracking Spreadsheet</strong></a> <em>(choose the right one for Inbound, Customer, or Outbound!)</em>. You will use this spreadsheet in tandem with this guide to log their daily momentum, sign off on system access, and ensure they are hitting their milestones.</div>
@@ -6327,10 +6338,7 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Knowledge Check 1: Signal Sorting &amp; Workflow Sequencing.</strong> Categorize scenarios as an Inbound Trigger or an Outbound Reason to Investigate, and identify the best next step after a trigger on a Tier 1 account.</li>
-<li><strong>Knowledge Check 2: Information vs. Insight &amp; Applying the Hypothesis Formula.</strong> Spot a business insight versus raw information, and choose the outreach that applies the formula without a presumptuous leap.</li>
-<li><strong>Knowledge Check 3: The Complete Outbound Motion (4 questions).</strong> Using a signal, deciding when research is enough, responding to "we're happy with our current solution," and handling a referral to another team.</li>
-<li><strong>Outbound Workbook, Activity 1: <a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1AYAezrP0bCmN9Gqu0pkVbEsg0lwrk7xMc4dDRxU8MYI/edit?usp=sharing">Build Your Outbound Plan</a>.</strong> The SDR picks a practice account that matches the industry they will support (Civil, General Contractor, MEP, Structures, or Owner &amp; Public Sector) and answers seven questions in order: Why this account? What do you know? What changed? What might it mean? Who might care? What do you want to learn? What would you do next?</li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Activity 1: <a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1AYAezrP0bCmN9Gqu0pkVbEsg0lwrk7xMc4dDRxU8MYI/edit?usp=sharing">Build Your Outbound Plan</a></div><p class="asg-sum">The SDR picks a practice account that matches the industry they will support (Civil, General Contractor, MEP, Structures, or Owner &amp; Public Sector) and answers seven questions in order.</p><p class="asg-lab">The seven questions</p><ol class="parts"><li>Why this account?</li><li>What do you know?</li><li>What changed?</li><li>What might it mean?</li><li>Who might care?</li><li>What do you want to learn?</li><li>What would you do next?</li></ol></li>
 </ul>
 
 <h3>Manager Checkpoint: Reviewing the Outbound Workbook</h3>
@@ -6435,9 +6443,7 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Interactive activities in the course:</strong> Which Account Gets Your Next 20 Minutes? (four rounds), the Account Prioritization drag-and-drop, the Trigger-Event Judgment Drill (six scenarios), Signal Stacking with Granite Ridge Civil, the Tier &amp; Execution Matching Drill, Promote, Hold or Demote? (five rounds), Identify the Hypothesis Type, the "An Account in Motion" walkthrough, and the SDR &amp; AE Ownership Division scenario.</li>
-<li><strong>Knowledge Check (4 questions):</strong> Prioritizing a strong-fit account with no signal versus a good-fit account with timely signals, responding when a Tier 1 trigger has expired, applying the hypothesis formula without a presumptuous leap, and deciding what to do when 25 minutes of research yields no signal.</li>
-<li><strong>Outbound Workbook, Activity 2: <a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1AYAezrP0bCmN9Gqu0pkVbEsg0lwrk7xMc4dDRxU8MYI/edit?usp=sharing">Build Your Target Account Strategy</a>.</strong> The SDR reviews 10 practice accounts and compares them using the prioritization framework. They tier all 10 accounts, choose their top two, make a tradeoff, match effort to each tier, build a Tier 1 hypothesis with stakeholders and a next action for one account, and write a short reflection. The workbook states there is <strong>no single right answer</strong>; they should be able to defend their choices with evidence.</li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Activity 2: <a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1AYAezrP0bCmN9Gqu0pkVbEsg0lwrk7xMc4dDRxU8MYI/edit?usp=sharing">Build Your Target Account Strategy</a></div><p class="asg-sum">The SDR reviews 10 practice accounts and compares them using the prioritization framework.</p><p class="asg-lab">What they complete</p><ol class="parts"><li>Tier all 10 accounts</li><li>Choose their top two</li><li>Make a tradeoff</li><li>Match effort to each tier</li><li>Build a Tier 1 hypothesis with stakeholders and a next action for one account</li><li>Write a short reflection</li></ol><div class="asg-note">The workbook states there is <strong>no single right answer</strong>. The SDR should be able to defend their choices with evidence.</div></li>
 </ul>
 
 <h3>Manager Checkpoint: Where Should You Spend Your Time?</h3>
@@ -6613,8 +6619,7 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Interactive practice in the course:</strong> Challenge: Where Would You Start? (Summit Civil), Quick Practice: Who Brings Which Perspective?, Activity: Same Trigger, Different Person (four rounds), Practice: Choose the Starting Point, and Practice: What Matters Next? These use examples and do not have a graded score.</li>
-<li><strong>Outbound Workbook, Activity 3: <a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1AYAezrP0bCmN9Gqu0pkVbEsg0lwrk7xMc4dDRxU8MYI/edit?usp=sharing">The 10-Minute Research Sprint</a>.</strong> This is where the SDR's <strong>real account</strong> starts. They choose one real Tier 1 or Tier 2 account they are responsible for pursuing and, working against a 10-minute timer, complete seven steps: Company Context, One Meaningful Signal, What It Might Mean, Who Is Most Likely to Know, a Working Hypothesis, Biggest Unknown and Next Action. They finish with a 60-second research sprint summary and a Manager or AE Check-In, which is the part you complete with them.</li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Activity 3: <a target="_blank" rel="noopener" href="https://docs.google.com/document/d/1AYAezrP0bCmN9Gqu0pkVbEsg0lwrk7xMc4dDRxU8MYI/edit?usp=sharing">The 10-Minute Research Sprint</a></div><p class="asg-sum">This is where the SDR's <strong>real account</strong> starts. They choose one real Tier 1 or Tier 2 account they are responsible for pursuing and, working against a 10-minute timer, complete seven steps.</p><p class="asg-lab">The seven steps</p><ol class="parts"><li>Company Context</li><li>One Meaningful Signal</li><li>What It Might Mean</li><li>Who Is Most Likely to Know</li><li>A Working Hypothesis</li><li>Biggest Unknown</li><li>Next Action</li></ol><p class="asg-lab">Then they finish with</p><ul class="plain"><li>A 60-second research sprint summary</li><li>A Manager or AE Check-In, which is the part <strong>you</strong> complete with them</li></ul></li>
 </ul>
 <p><em>Note:</em> The course does not include a knowledge check. Activity 3 is the main evidence of what the SDR has learned.</p>
 
@@ -6744,9 +6749,7 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Interactive practice in the course:</strong> Activity 1: Find the Relevant Detail (three scenarios), Activity 2: From Signal to Message (four scenarios), Activity 3: Edit the Email (the Marcus / Phoenix email), Activity 4: Choose the CTA (four scenarios) and Activity 5: What Comes Next? (choose a follow-up, then write one). These are practice and are not graded.</li>
-<li><strong>Knowledge Check:</strong> Four scenario questions covering the Observation → Relevance → Question opening, the lowest-friction CTA, a follow-up that adds a new angle and outreach with no account-level trigger.</li>
-<li><strong>Outbound Workbook, Activity 4: Turn Your Research Into Outreach.</strong> The SDR goes back to the <strong>real account from Course 3</strong>, without restarting the research, and writes two connected emails: a <strong>first-touch email</strong> (stakeholder, role, subject line, body, and an explanation of their choices) and a <strong>follow-up email</strong> that assumes no response (subject line, body, and what it adds that the first message did not). They save both, because the messages carry forward into Course 5.</li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Activity 4: Turn Your Research Into Outreach</div><p class="asg-sum">The SDR goes back to the <strong>real account from Course 3</strong>, without restarting the research, and writes two connected emails.</p><div class="asg-cols"><div><p class="asg-lab">First-touch email</p><ul class="plain"><li>Stakeholder and role</li><li>Subject line</li><li>Body</li><li>An explanation of their choices</li></ul></div><div><p class="asg-lab">Follow-up email (assumes no response)</p><ul class="plain"><li>Subject line</li><li>Body</li><li>What it adds that the first message did not</li></ul></div></div><div class="asg-note">They save both messages, because they carry forward into Course 5.</div></li>
 </ul>
 
 <h3>Manager Checkpoint: Turning Research Into a Message</h3>
@@ -6901,9 +6904,7 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Interactive practice in the course:</strong> Activity 1: Build the Campaign Brief (15 specialty contractors expanding into new markets), Activity 4: What Would You Do Next? (four scenarios), Activity 5: Diagnose the Campaign (four scenarios plus a written diagnosis) and Activity 6: Let the Market Change Your Strategy (choose one of five changes and decide whether to continue, adjust, redirect or pause). These are practice and are not graded.</li>
-<li><strong>Knowledge Checks:</strong> Knowledge Check 1 (match strategy to account tier, three questions), Knowledge Check 2 (choose the channel for the purpose, five questions), a Quick Knowledge Check on opt-outs and a final seven-question Knowledge Check on campaign judgment.</li>
-<li><strong>Outbound Workbook, Activity 5: Build Your Outbound Campaign.</strong> The SDR carries forward the <strong>real account, research and Course 4 messages</strong> and turns the one hypothesis into a coordinated, multichannel campaign of six connected touches they could execute this week. They complete eight sections: Define the Campaign, Determine the Execution Strategy, Bring Forward Your Course 4 Messaging, Build the Outreach Cadence (six touches), Review the Campaign as a Whole, Identify Your Adaptation Points (five scenarios), Define How You Will Evaluate the Campaign, and Prepare for Execution &amp; Final Review (a closing summary). They save their work, which carries forward to Course 6.</li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Activity 5: Build Your Outbound Campaign</div><p class="asg-sum">The SDR carries forward the <strong>real account, research and Course 4 messages</strong> and turns the one hypothesis into a coordinated, multichannel campaign of six connected touches they could execute this week.</p><p class="asg-lab">The eight sections</p><ol class="parts"><li>Define the Campaign</li><li>Determine the Execution Strategy</li><li>Bring Forward Your Course 4 Messaging</li><li>Build the Outreach Cadence (six touches)</li><li>Review the Campaign as a Whole</li><li>Identify Your Adaptation Points (five scenarios)</li><li>Define How You Will Evaluate the Campaign</li><li>Prepare for Execution &amp; Final Review (a closing summary)</li></ol><div class="asg-note">They save their work, which carries forward to Course 6.</div></li>
 </ul>
 
 <h3>Manager Checkpoint: From Messages to a Campaign</h3>
@@ -7081,9 +7082,7 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Interactive practice in the course:</strong> Activity 1: Build Your Outreach Block (a 60-minute block with 12 Tier 2 and 8 Tier 3 accounts), Activity 2: Navigate the Objection, Activity 4: Write the Note Someone Else Could Use and Activity 5: Review the Block and Change the Right Thing. These are practice and are not graded.</li>
-<li><strong>Knowledge Checks:</strong> Knowledge Check 1: Follow the Conversation (confirmation, contradiction or expansion), a "Send me something" scenario, and a final Knowledge Check: Diagnose the Problem (an SDR with strong activity but low conversion).</li>
-<li><strong>Outbound Workbook, Activity 6: Prepare, Practice &amp; Improve Your Outbound Execution.</strong> The SDR plans an outreach block (date and time, campaign and persona focus, and a block objective), carries forward the <strong>same real account</strong> (account, tier, stakeholder, signal and hypothesis), and prepares a call (reason for calling, opener, primary question and follow-up question). They then practice in two roleplay rounds with a facilitator playing their real target stakeholder: <strong>Round 1</strong> uses their actual opener, and <strong>Round 2</strong> uses a scenario the facilitator picks (A: "Send me an email," B: "Not interested," C: names a competitor, D: hypothesis is wrong, E: wrong stakeholder, F: the prospect engages, G: another objection specific to their vertical). They write a quick reflection, and the facilitator completes a <strong>Roleplay Scorecard</strong> (12 skills rated Needs Practice, Developing or Ready) and feedback. <strong>The scorecard is also the SDR's completion record.</strong></li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Activity 6: Prepare, Practice &amp; Improve Your Outbound Execution</div><p class="asg-sum">The SDR prepares an outreach block and a call for their <strong>same real account</strong>, then practices in two roleplay rounds with a facilitator playing their real target stakeholder.</p><div class="asg-cols"><div><p class="asg-lab">Plan the outreach block</p><ul class="plain"><li>Date and time</li><li>Campaign and persona focus</li><li>Block objective</li></ul></div><div><p class="asg-lab">Prepare the call</p><ul class="plain"><li>Carry forward the account, tier, stakeholder, signal and hypothesis</li><li>Reason for calling and opener</li><li>Primary question and follow-up question</li></ul></div></div><p class="asg-lab">Roleplay</p><ul class="plain"><li><strong>Round 1:</strong> uses their actual opener.</li><li><strong>Round 2:</strong> uses a scenario the facilitator picks: A: "Send me an email," B: "Not interested," C: names a competitor, D: hypothesis is wrong, E: wrong stakeholder, F: the prospect engages, G: another objection specific to their vertical.</li><li>They write a quick reflection.</li></ul><p class="asg-lab">Facilitator</p><ul class="plain"><li>Completes a <strong>Roleplay Scorecard</strong> (12 skills rated Needs Practice, Developing or Ready) and feedback.</li></ul><div class="asg-note"><strong>The scorecard is also the SDR's completion record.</strong></div></li>
 </ul>
 
 <h3>Manager Checkpoint: Run the Roleplay and Review the Block</h3>
@@ -7261,9 +7260,8 @@ Roleplaying Guide</u></a></p>
 
 <p><strong>SDR Assignments:</strong></p>
 <ul>
-<li><strong>Knowledge Checks in the course:</strong> Knowledge Check 1: What Should Happen Next? (four questions), Knowledge Check 2: Partner With Your AE (four questions) and a Final Knowledge Check (five questions).</li>
-<li><strong>Activity: AE Partnership Alignment.</strong> Before going live, the SDR meets with the AE or AEs they will support and works through 13 alignment topics (when to involve the AE, what a strong opportunity looks like, which prospect responses to surface immediately, Tier 1 and executive coordination, which stakeholders each person owns, multithreading, handoff context, how to share intelligence, what the SDR handles independently, how to ask for product or competitive help, how feedback will be shared and how often to review priority accounts). They then capture six takeaways.</li>
-<li><strong>Outbound Workbook, Strategic Account Capstone: Build, Defend &amp; Execute Your Account Strategy.</strong> The SDR returns to the <strong>real account from the Course 3 research sprint</strong> and builds a full account plan in 11 sections: Account Overview &amp; Why Now, Account Hypothesis, Map the Account, Multithreading Strategy, Messaging Strategy, Bring Forward Outreach Strategy, What You Still Need to Learn, SDR + AE Ownership, a 30-Day Action Plan, Define Success, and an AE Account Plan Review &amp; Refine. They also prepare answers to seven pressure-test questions and <strong>present and defend the strategy (5 to 10 minutes) to their manager or AE.</strong> The Evaluation Scorecard in the workbook rates eight competencies as Needs Practice, Developing or Ready.</li>
+<li class="asg"><div class="asg-t">Activity: AE Partnership Alignment</div><p class="asg-sum">Before going live, the SDR meets with the AE or AEs they will support and works through 13 alignment topics, then captures six takeaways.</p><p class="asg-lab">Topics covered</p><ol class="parts"><li>When to involve the AE</li><li>What a strong opportunity looks like</li><li>Which prospect responses to surface immediately</li><li>Tier 1 and executive coordination</li><li>Which stakeholders each person owns</li><li>Multithreading</li><li>Handoff context</li><li>How to share intelligence</li><li>What the SDR handles independently</li><li>How to ask for product or competitive help</li><li>How feedback will be shared</li><li>How often to review priority accounts</li></ol><div class="asg-note">The activity has 13 topics, but only 12 are named in the course summary this page was built from. Add the missing one from the workbook.</div></li>
+<li class="asg"><div class="asg-t">Outbound Workbook, Strategic Account Capstone: Build, Defend &amp; Execute Your Account Strategy</div><p class="asg-sum">The SDR returns to the <strong>real account from the Course 3 research sprint</strong> and builds a full account plan in 11 sections.</p><p class="asg-lab">The 11 sections</p><ol class="parts"><li>Account Overview &amp; Why Now</li><li>Account Hypothesis</li><li>Map the Account</li><li>Multithreading Strategy</li><li>Messaging Strategy</li><li>Bring Forward Outreach Strategy</li><li>What You Still Need to Learn</li><li>SDR + AE Ownership</li><li>A 30-Day Action Plan</li><li>Define Success</li><li>AE Account Plan Review &amp; Refine</li></ol><p class="asg-lab">Then they</p><ul class="plain"><li>Prepare answers to seven pressure-test questions.</li><li><strong>Present and defend the strategy (5 to 10 minutes) to their manager or AE.</strong></li></ul><div class="asg-note">The Evaluation Scorecard in the workbook rates eight competencies as Needs Practice, Developing or Ready.</div></li>
 </ul>
 
 <h3>Manager Checkpoint: Capstone Review &amp; Defense</h3>
@@ -11969,7 +11967,8 @@ apply these universal foundations to their specific assigned motion
 const TRACKS={
  inbound:{name:'Inbound',color:'#0063a3',desc:'Speed-to-lead and intent mapping'},
  customer:{name:'Customer',color:'#2f7d32',desc:'Whitespace mining and cross-sell'},
- outbound:{name:'Outbound',color:'#a65f00',desc:'Cold market engineering (New Logo)'}
+ outbound:{name:'Outbound',color:'#a65f00',desc:'Cold market engineering (New Logo)'},
+ ops:{name:'O&PS',color:'#6b4aa0',desc:'Owners & Public Sector'}
 };
 const WEEKS={
  w1:{name:'Week 1',sub:'Foundations & Industry Context',blurb:'Intro to Trimble, the construction landscape & personas, your role, and the sales team structure.'},
@@ -12008,7 +12007,7 @@ Object.keys(TRACKS).forEach(tr=>{
   {key:'m1',label:'Module 1 · Welcome to Trimble',title:'Module 1: Welcome to Trimble',parts:[{t:'w1_m1'}]},
   {key:'m2',label:'Module 2 · Foundations & Industry',title:'Module 2: Foundations & Industry Context',parts:[{t:'w1_m2'}]},
   {key:'m3',label:'Module 3 · SDR Execution',title:'Module 3: SDR Execution: From Prospect to Pipeline',parts:[{t:'w1_m3'}]},
-  {key:'m4',label:'Sales Org & Territory Assignment',title:'Module 4: Structure of the Sales Organization at Trimble',parts:[{t:'w1_m4'},{h:'Day 4 · Manager Checkpoint: '+tn+' Track'},{t:'v_'+tr}]},
+  {key:'m4',label:'Sales Org & Territory Assignment',title:'Module 4: Structure of the Sales Organization at Trimble',parts:[{t:'w1_m4'},{h:'Day 4 · Manager Checkpoint: '+tn+' Track'},tr==='ops'?{soon:tn+' Track · Day 4 Manager Checkpoint'}:{t:'v_'+tr}]},
   {key:'cap',label:'Week 1 Capstone & AE Sign-Off',title:'Week 1 Capstone: Manager Checkpoint & AE Sign-Off',parts:[{t:'w1_cap'}]}];
  add(tr+'/w1',{title:'Week 1 · '+WEEKS.w1.sub,track:tr,week:'w1',crumb:tn,subs:w1subs,parts:[{intro:'Week 1 builds foundations and industry context. The Day 4 checkpoint (in Module 4) is specific to the '+tn+' team.'}]});
  w1subs.forEach(s=>add(tr+'/w1/'+s.key,{title:s.title,track:tr,week:'w1',crumb:tn+' · Week 1',badge:s.badge,banner:s.banner,parts:s.parts,sub:true}));
@@ -12034,7 +12033,7 @@ Object.keys(TRACKS).forEach(tr=>{
   {key:'c5',label:'Course 5 · Building Outbound Campaigns',title:'Course 5: Building and Executing Your Outbound Campaigns',badge:'Workbook Activity 5',parts:[{t:'w3o_c5'}]},
   CERT];
  else subs=[{key:'train',label:'Role-Based Training',tag:'To come',title:tn+' Track · Week 3 Role-Based Training',parts:[{soon:tn+' Track · Week 3 Role-Based Training'}]},CERT];
- add(tr+'/w3',{title:'Week 3 · '+WEEKS.w3.sub,track:tr,week:'w3',crumb:tn,soon:tr==='customer',partial:tr==='outbound'?'Courses 1–5 ready':'',subs:subs,
+ add(tr+'/w3',{title:'Week 3 · '+WEEKS.w3.sub,track:tr,week:'w3',crumb:tn,soon:tr==='customer'||tr==='ops',partial:tr==='outbound'?'Courses 1–5 ready':'',subs:subs,
   parts:tr==='outbound'?[{t:'w3o_overview'}]:[{intro:tr==='inbound'?'Week 3 for the Inbound track covers call flow, objection handling and lead routing, plus the Lead Conversion & Sequencing Workflow Certification.':'Role-based training for the '+tn+' track has not been built yet. The Lead Conversion & Sequencing Workflow Certification is available below.'}]});
  subs.forEach(s=>add(tr+'/w3/'+s.key,{title:s.title,track:tr,week:'w3',crumb:tn+' · Week 3',badge:s.badge,parts:s.parts,sub:true}));
  const AS={inbound:'Inbound Roleplay',customer:'Account Outreach Roleplay',outbound:'Cold Outreach Roleplay'};
@@ -12046,8 +12045,9 @@ Object.keys(TRACKS).forEach(tr=>{
  if(tr==='outbound')s4=[
    {key:'c6',label:'Course 6 · Outbound Execution',title:'Course 6: Outbound Execution — Running and Improving the Outreach Block',badge:'Workbook Activity 6',parts:[{t:'w3o_c6'}]},
    {key:'c7',label:'Course 7 · Advancing & AE Partnership',title:'Course 7: Advancing the Conversation & Partnering With Your AE',badge:'Strategic Account Capstone',parts:[{t:'w3o_c7'}]}].concat(w4common);
+ else if(tr==='ops')s4=[{key:'train',label:'Role Track Wrap-up',tag:'To come',title:tn+' Track · Week 4 Role Track Wrap-up',parts:[{soon:tn+' Track · Week 4 Role Track Wrap-up'}]}];
  else s4=w4common;
- add(tr+'/w4',{title:'Week 4 · '+WEEKS.w4.sub,track:tr,week:'w4',crumb:tn,partial:tr==='outbound'?'Courses 6–7 ready':'',subs:s4,
+ add(tr+'/w4',{title:'Week 4 · '+WEEKS.w4.sub,track:tr,week:'w4',crumb:tn,soon:tr==='ops',partial:tr==='outbound'?'Courses 6–7 ready':'',subs:s4,
   parts:tr==='outbound'?[{t:'w4o_overview'}]:[{intro:'Week 4 wraps up the '+tn+' role track: the final roleplay assessment, the go-live readiness checkpoint (timeblocking, dashboards and floor activation) and graduation.'}]});
  s4.forEach(s=>add(tr+'/w4/'+s.key,{title:s.title,track:tr,week:'w4',crumb:tn+' · Week 4',badge:s.badge,parts:s.parts,sub:true}));
 });
