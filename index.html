@@ -78,6 +78,14 @@ article .hero h1{color:#fff;font-size:2rem;margin:0 0 .35em;position:relative;z-
 article h2.hsec{display:flex;align-items:center;gap:12px;border-top:0;padding-top:0;margin:1.9em 0 .2em;color:var(--blue);font-size:1.25rem}
 article h2.hsec:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
 article h2.hsec+.hgrid{margin-top:.9em}
+/* ---- Manager Toolkit ---- */
+.ph{color:#c62828;font-weight:700}
+.todo{display:inline-block;background:var(--ypale);border:1px dashed var(--yellow);border-radius:6px;padding:0 8px;font-weight:700;font-size:.8rem;color:#7a4a00;white-space:nowrap}
+table.qr td:first-child,table.ct td:first-child{white-space:nowrap}
+table.qr td:first-child{min-width:7.5rem}table.ct td:first-child{white-space:normal;min-width:11rem}
+table.qr td,table.ct td{vertical-align:top}
+.hcard.tk{border-top-color:var(--yellow)}.hcard.tk:hover{border-color:var(--yellow)}
+.hcard.tk .num{background:var(--ypale);font-size:1.05rem}
 .hsub{color:var(--muted);font-size:.92rem;margin:0 0 .9em}
 .hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:0 0 .5em}
 .hcard{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:5px solid var(--c,var(--tblue));border-radius:12px;padding:18px 18px 14px;text-decoration:none!important;color:var(--ink)!important;box-shadow:0 1px 2px rgba(0,30,80,.05);transition:box-shadow .18s,transform .18s,border-color .18s}
@@ -284,6 +292,152 @@ details.course .dc>h3:first-child,details.course .dc>p:first-child{margin-top:.8
 <header><button id="menu" aria-label="Toggle navigation">☰</button><div class="brand" onclick="location.hash='#/'"><img id="logo" alt="Trimble"><span>AECO SDR Manager Onboarding Playbook</span></div><div class="sp"></div><nav class="topnav"><a href="#/">Home</a><a href="#/menu" id="topmenu">Menu</a></nav><button onclick="window.print()">Print page</button></header>
 <div class="shell"><nav id="side"></nav><div id="main"><article id="page"></article></div><aside id="outline"></aside></div>
 <div id="tpls" hidden>
+<template id="t-tk_quick">
+<p class="lead">The whole onboarding on one page: what happens when, what you do, and what &ldquo;pass&rdquo; means. Every row links to the full guidance. Tip: use <strong>Print page</strong> in the header for a one-page copy.</p>
+
+<h2>Before Day 1</h2>
+<ul>
+<li><strong>IS Onboarding Form:</strong> submit it as soon as the offer is accepted, then share the ticket link with Brendan Madden and Bri Day.</li>
+<li><strong>Sales Operations access ticket:</strong> Jira project <em>User System Access (SYS)</em>, type <em>Joiner</em> (external) or <em>Mover</em> (internal). Needs the new hire&rsquo;s Trimble email; covers Everstage, Salesforce DX &ndash; Production and DX &ndash; Sandbox.</li>
+<li><strong>Onboarding Team:</strong> notify them at least one week before the start date.</li>
+<li><strong>Pre-start email:</strong> send to both their Trimble and personal email.</li>
+<li><strong>Good to know:</strong> other SDR tools are assigned within two business days of starting, and the Gong Engage User Policy Agreement must be completed to get an Engage license.</li>
+</ul>
+<p><a href="#/start/success/setup">Full set-up process &rarr;</a></p>
+
+<h2>Timeline at a glance</h2>
+<div class="tw"><table class="qr"><thead><tr><th>When</th><th>Focus</th><th>Your actions</th><th>Gate / pass</th></tr></thead><tbody>
+<tr><td><strong>Day 1</strong></td><td>Welcome &amp; baseline</td><td>Run the Day 1 kickoff checklist: workspace, team intro and bio slide, chats and email lists, mentor pairing, tracking folder and sheet. <a href="#/start/success/day1">Checklist &rarr;</a></td><td>New hire attends IS and People Experience orientations.</td></tr>
+<tr><td><strong>Daily, first two weeks</strong></td><td>Coaching rhythm</td><td>30&ndash;45 minute end-of-day check-in (one shared meeting if two or more SDRs start together). <a href="#/start/overview/coaching">Coaching framework &rarr;</a></td><td>Pace: 2&ndash;3 modules per day.</td></tr>
+<tr><td><strong>Week 1</strong></td><td>Foundations &amp; Industry Context (Modules 1&ndash;4)</td><td>Review each module checkpoint, walk through the 2026 Global AECO Direct Sales Team Structure, run the Week 1 Capstone. Send Sales Enablement direct feedback on progress, readiness and tech access. Customer &amp; Outbound: confirm they are cleared for the Independent Prep Assignment before you introduce their AE.</td><td>Passing score on the 2026 Americas Team Structure Quiz, plus AE sign-off.</td></tr>
+<tr><td><strong>Week 2</strong></td><td>Technical Stack &amp; Role Execution</td><td>Salesforce DX, ZoomInfo, LinkedIn Sales Navigator, Gong Engage, Seismic; prospecting, objections and the SDR-to-AE handoff.</td><td>Feeds the Lead Conversion &amp; Sequencing Workflow Certification (below).</td></tr>
+<tr><td><strong>Week 3</strong></td><td>Role track</td><td>Inbound: call flow, objection handling, lead routing. Outbound: Courses 1&ndash;5. Customer and O&amp;PS tracks are still to come.</td><td><strong>Lead Conversion &amp; Sequencing Workflow Certification:</strong> 30-minute live test, 80 of 100 to pass. Unlocks the role-track training.</td></tr>
+<tr><td><strong>Weeks 3&ndash;4</strong></td><td>Final assessment</td><td>30-minute live roleplay run by SDR Management or Sales Enablement, normally Thursday or Friday, adjusted to the SDR&rsquo;s pace.</td><td>Pass or retake (see next section).</td></tr>
+<tr><td><strong>Graduation</strong></td><td>Go live</td><td>Review the dashboard, KPIs and the SDR Arena, assign a timeblocking activity, confirm the floor launch date. SDR completes the Post-Onboarding Assessment (about 2 hours), self-assessment and onboarding survey. Clarify quota and lock in a recurring 1:1.</td><td>Live on the phones the next business day.</td></tr>
+</tbody></table></div>
+
+<h2>Every week: the Friday / Monday rhythm</h2>
+<div class="ovgrid three">
+<div class="ovcard"><div class="ovk">Friday by end of day</div><h4>Two scorecards</h4><p>The SDR completes their self-reflection; you complete your manager assessment against the weekly benchmarks.</p></div>
+<div class="ovcard"><div class="ovk">Friday sync</div><h4>5&ndash;10 minute alignment</h4><p>Compare the two scorecards, close gaps between self-view and your score, and set expectations for next week. Log both in the SDR Onboarding Tracker tab before you sign off.</p></div>
+<div class="ovcard"><div class="ovk">Monday morning</div><h4>Enablement review</h4><p>Sales Enablement reviews every scorecard for trends, mismatches and requests for extra support, so be candid in your Friday notes.</p></div>
+</div>
+<p><a href="#/start/overview/endweek">End-of-week protocol &rarr;</a></p>
+
+<h2>Pass marks &amp; what happens next</h2>
+<div class="ovgrid two">
+<div class="ovcard"><div class="ovk">Lead Conversion &amp; Sequencing Workflow Certification</div><h4>80 / 100 to pass</h4><p>Below 80: walk through the point deductions, then they retake the following Tuesday. A retake does not derail tracking; they can still complete the Final Assessment as planned once they clear it.</p></div>
+<div class="ovcard"><div class="ovk">Final roleplay assessment</div><h4>Pass &rarr; live next business day</h4><p><strong>First miss:</strong> actionable feedback and a retake the following business day. <strong>Second miss:</strong> start a separate performance conversation, which may include People Experience (PX).</p></div>
+</div>
+<div class="note warn"><strong>Automatic &ldquo;incomplete&rdquo;:</strong> skipping the CRM conflict check, creating duplicate records, or losing pipeline sourcing credit (forgetting &ldquo;Keep Opportunity Team&rdquo; when handing a deal to an AE) means the certification cannot pass, whatever the points.</div>
+<p><a href="#/start/apps/struggle">If a new hire is struggling &rarr;</a></p>
+
+<h2>What differs by team</h2>
+<div class="ovgrid two">
+<div class="ovcard trk-in"><div class="ovk">Inbound</div><h4>Speed-to-lead</h4><p>Triage Readiness &amp; Team Structure Quiz in Week 1; Week 3 covers call flow, objection handling and lead routing. <a href="#/inbound">Team plan &rarr;</a></p></div>
+<div class="ovcard trk-cu"><div class="ovk">Customer</div><h4>Whitespace &amp; cross-sell</h4><p>AE Alignment quiz, AE assignment and Independent Prep before the AE meeting. Week 3 training is to come. <a href="#/customer">Team plan &rarr;</a></p></div>
+<div class="ovcard trk-ou"><div class="ovk">Outbound</div><h4>New logo</h4><p>AE Alignment quiz and AE assignment in Week 1; Courses 1&ndash;7 across Weeks 3&ndash;4. <a href="#/outbound">Team plan &rarr;</a></p></div>
+<div class="ovcard trk-op"><div class="ovk">O&amp;PS</div><h4>Owners &amp; Public Sector</h4><p>Weeks 1&ndash;2 are shared; Weeks 3&ndash;4 are still to come. <a href="#/ops">Team plan &rarr;</a></p></div>
+</div>
+
+<h2>Keep handy</h2>
+<div class="ovgrid two">
+<a class="ovlink" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/18znf-tRmtS8HfCUeJWwyB6jQ6xyKS1bz"><span>Tracking</span>Onboarding Tracking Spreadsheets</a>
+<a class="ovlink" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/11U7ZgSEIYM09WCAnRuWYquaYsxsthPNR?usp=drive_link"><span>Tracking</span>New Hire OB &ndash; Tracking &amp; Assignments folder</a>
+<a class="ovlink" target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1hUBc3gQIzy9s__OPEaGWbDtb-dm_eI3MH8PCmvSWMc4/edit"><span>Reference</span>2026 Global AECO Direct Sales Team Structure Overview</a>
+<a class="ovlink" target="_blank" rel="noopener" href="https://confluence.trimble.tools/spaces/ASSE/pages/1216022198/SDR+Onboarding+Hub"><span>Reference</span>SDR Onboarding Hub (Confluence)</a>
+</div>
+<p><a href="#/tk/contacts">Who to contact &rarr;</a></p>
+</template>
+<template id="t-struggle">
+<p class="lead">Most struggling new hires show it early. Your Friday scorecards and daily check-ins are the early-warning system. This page puts the guide&rsquo;s retake, escalation and enablement steps in one place so you know what to do and when.</p>
+
+<h2>Signals to act on</h2>
+<ul>
+<li>Falling behind the expected pace of 2&ndash;3 modules per day, or assignments and scavenger hunts left incomplete.</li>
+<li>A gap between their Friday self-score and your manager score. Sales Enablement flags these on Monday too.</li>
+<li>Tool licenses or system access still missing, which stalls everything downstream.</li>
+<li>Scoring below 80 on the Lead Conversion &amp; Sequencing Workflow Certification, or missing the final roleplay.</li>
+<li>Data-integrity misses: skipping the CRM conflict check, creating duplicates, or losing pipeline sourcing credit.</li>
+</ul>
+
+<h2>The four steps</h2>
+<div class="steps">
+<div class="step"><div class="sn">1</div><div class="sb"><h4>Catch it early</h4><p>Use the daily 30&ndash;45 minute check-in to ask what is blocking them. Put the concern in your Friday manager assessment in plain terms. Enablement uses your candid notes on Monday to plan extra support, content or targeted coaching.</p></div></div>
+<div class="step"><div class="sn">2</div><div class="sb"><h4>Remove blockers first</h4><p>If they are missing licenses or access, ping Sales Enablement right away to escalate the tickets; do not wait for Monday. Check the Gong Engage User Policy Agreement is signed if they have no Engage license.</p></div></div>
+<div class="step"><div class="sn">3</div><div class="sb"><h4>Coach to the gap, then retake</h4><p>Walk through the exact points where they lost marks (for the certification, the data hygiene or navigation gaps). Give actionable feedback, pair them with their SDR mentor for peer support, then schedule the retake: the following Tuesday for the Lead Conversion certification, the following business day for the final roleplay.</p></div></div>
+<div class="step"><div class="sn">4</div><div class="sb"><h4>Escalate after a second miss</h4><p>If they do not pass the final roleplay retake, start a separate performance conversation, which may include People Experience (PX). Bring your documented feedback and scorecards.</p></div></div>
+</div>
+
+<h2>If this happens, do this</h2>
+<div class="tw"><table><thead><tr><th>Situation</th><th>Your move</th></tr></thead><tbody>
+<tr><td>Missing licenses or tool access</td><td>Ping Sales Enablement immediately to escalate the tickets. <a href="#/tk/contacts">Contacts &rarr;</a></td></tr>
+<tr><td>Behind on pace</td><td>Flag it in the Friday scorecard so Enablement can step in; the final assessment date flexes to the SDR&rsquo;s pace (Thursday or Friday).</td></tr>
+<tr><td>Self-score is much higher than yours</td><td>Use the Friday 5&ndash;10 minute sync to walk through both scorecards and agree on specifics for next week.</td></tr>
+<tr><td>Under 80 on the certification</td><td>Review the point deductions with them and book the retake for the following Tuesday. Reassure them the retake does not derail their tracking.</td></tr>
+<tr><td>Data-integrity miss (no conflict check, duplicates, sourcing credit lost)</td><td>The evaluation is automatically incomplete. Coach on the specific step, then retake.</td></tr>
+<tr><td>Fails the final roleplay once</td><td>Give actionable feedback and schedule a retake for the following business day.</td></tr>
+<tr><td>Fails the final roleplay retake</td><td>Open a separate performance conversation, which may include PX.</td></tr>
+</tbody></table></div>
+
+<h2>Suggested: keep a simple record</h2>
+<p>The guide doesn&rsquo;t require this, but it makes any later conversation with PX much easier. After each coaching moment, note the date, the specific gap you saw, the feedback you gave, what you agreed, and the retake date. Your Friday scorecards in the tracking sheet already hold much of this.</p>
+
+<h2>Opening the conversation</h2>
+<div class="ovgrid three">
+<div class="ovcard"><div class="ovk">Start with them</div><h4>&ldquo;What is getting in the way?&rdquo;</h4><p>Find out whether it is access, understanding, confidence or workload before you coach the symptom.</p></div>
+<div class="ovcard"><div class="ovk">Be specific</div><h4>Point to the evidence</h4><p>Use the rubric lines, scorecard gaps and call moments, not general impressions.</p></div>
+<div class="ovcard"><div class="ovk">End with a plan</div><h4>One next step, one date</h4><p>Agree the retake or practice, who supports them, and when you will check in again.</p></div>
+</div>
+<div class="note">The guide defines retakes and the PX trigger but not any formal performance process beyond that. Confirm next steps with your People Experience partner, Kristen Coltman, before formal action.</div>
+<p><a href="#/tk/quick">Back to the quick reference &rarr;</a></p>
+</template>
+<template id="t-tk_contacts">
+<p class="lead">Who to go to for what during onboarding, from system access to escalations.</p>
+
+<h2>Key people</h2>
+<div class="ovgrid two chats">
+<div class="ovcard"><div class="ovk">Sales Enablement</div><h4>Bri Day</h4><p>Global Onboarding Program Manager. Your point of contact for onboarding progress, access issues and extra enablement support.</p></div>
+<div class="ovcard"><div class="ovk">Sales Enablement</div><h4>Brendan Madden</h4><p>Americas Onboarding Program Manager. Leads the daily onboarding check-ins with new hires and conducts the final assessment.</p></div>
+<div class="ovcard"><div class="ovk">Sales Operations</div><h4>Jenny Troy</h4><p>SMB &amp; SDR Business Partner and strategic partner to the SDR team. Co-authored the onboarding program with Bri Day. Reach out to Jenny for changes or feedback on this guide.</p></div>
+<div class="ovcard"><div class="ovk">People Experience (PX)</div><h4>Kristen Coltman</h4><p>Your PX partner. Check in before any formal performance conversation.</p></div>
+</div>
+
+<h2>Who handles what</h2>
+<div class="tw"><table class="ct"><thead><tr><th>I need&hellip;</th><th>Go to</th><th>Notes</th></tr></thead><tbody>
+<tr><td>IS onboarding for a new hire</td><td><a target="_blank" rel="noopener" href="https://cisjira.trimble.com/servicedesk/customer/portal/19/create/403">Trimble IS Onboarding Form</a>; share the ticket with <strong>Brendan Madden</strong> and <strong>Bri Day</strong></td><td>Submit as soon as the offer is accepted.</td></tr>
+<tr><td>Access to Everstage, Salesforce DX &ndash; Production, DX &ndash; Sandbox</td><td><strong>Sales Operations</strong>, via a <a target="_blank" rel="noopener" href="https://jira.trimble.tools/secure/CreateIssue!default.jspa">Jira ticket</a> (project User System Access, SYS)</td><td>Needs the new hire&rsquo;s Trimble email. Sales Ops sets permissions, roles, territory and comp.</td></tr>
+<tr><td>Tool and Day 1 setup</td><td><strong>Onboarding Team</strong></td><td>Notify at least one week before the start date.</td></tr>
+<tr><td>Gong Engage, Challenger, Seismic, ZoomInfo, 6sense, LinkedIn Sales Navigator, Consensus tools</td><td>Assigned automatically within two business days of starting. If still missing, <strong>Sales Enablement</strong> (Bri Day)</td><td>Gong Engage also needs the User Policy Agreement completed.</td></tr>
+<tr><td>Progress feedback, tech access issues, extra coaching</td><td><strong>Sales Enablement</strong> (start with <strong>Bri Day</strong>)</td><td>Weekly scorecards (Friday) are reviewed Monday morning. Week 1 feedback goes to them directly.</td></tr>
+<tr><td>A final roleplay assessor</td><td><strong>Brendan Madden</strong>, <strong>SDR Management</strong> or <strong>Sales Enablement</strong></td><td>30-minute live roleplay.</td></tr>
+<tr><td>A performance conversation</td><td><strong>People Experience (PX)</strong>: <strong>Kristen Coltman</strong></td><td>After a second failed final roleplay attempt. <a href="#/start/apps/struggle">Playbook &rarr;</a></td></tr>
+<tr><td>Product, competitor or pricing answers</td><td>The SDR&rsquo;s <strong>AE</strong> or an <strong>SME</strong></td><td>SDRs should route these, not answer them.</td></tr>
+<tr><td>Daily check-ins with the new hire</td><td><strong>Brendan Madden</strong> (Americas Onboarding Program Manager)</td><td>Facilitates the daily onboarding check-ins.</td></tr>
+<tr><td>Changes or feedback on this guide</td><td><strong>Jenny Troy</strong> (SMB &amp; SDR Business Partner)</td><td>Co-author of the onboarding program.</td></tr>
+<tr><td>Peer support for the new hire</td><td>Their assigned <strong>SDR mentor</strong></td><td>Introduce them on Day 1.</td></tr>
+</tbody></table></div>
+
+<h2>Chats &amp; email lists</h2>
+<div class="ovgrid three chats">
+<div class="ovcard"><div class="ovk">Google Chat</div><h4><a target="_blank" rel="noopener" href="https://chat.google.com/room/AAQAlMIS6Co?cls=0">AECO SDR Questions Hotline</a></h4><p>Quick answers on process, tooling and routing.</p></div>
+<div class="ovcard"><div class="ovk">Google Chat</div><h4><a target="_blank" rel="noopener" href="https://chat.google.com/room/AAQAXfcUzKA?cls=0">AECO SDR Community Chat</a></h4><p>Team-wide connection and announcements.</p></div>
+<div class="ovcard"><div class="ovk">Google Chat</div><h4><a target="_blank" rel="noopener" href="https://chat.google.com/room/AAAAcomsw6o?cls=0">Trimble AECO Sales Chat</a></h4><p>The wider AECO sales space.</p></div>
+</div>
+<div class="ovgrid two chats">
+<div class="ovcard"><div class="ovk">Email list</div><h4><a target="_blank" rel="noopener" href="https://groups.google.com/a/trimble.com/g/sdr-americas-ug/members">Americas SDR</a></h4><p>Add every new Americas hire.</p></div>
+<div class="ovcard"><div class="ovk">Email list</div><h4><a target="_blank" rel="noopener" href="https://groups.google.com/a/trimble.com/g/global-sdr-ug/members">Global SDR</a></h4><p>Add every new hire.</p></div>
+</div>
+
+<h2>Other contacts you may need</h2>
+<p>For anything not listed above, ask in the <a target="_blank" rel="noopener" href="https://chat.google.com/room/AAQAlMIS6Co?cls=0">AECO SDR Questions Hotline</a> and someone can point you to the right person.</p>
+<div class="tw"><table class="ct"><thead><tr><th>If you need&hellip;</th><th>Start here</th></tr></thead><tbody>
+<tr><td>IT help for Okta or device problems on Day 1</td><td>Raise it with the IS team through your onboarding ticket.</td></tr>
+<tr><td>Salesforce DX or Gong Engage licensing and permissions</td><td>Start with Sales Enablement (Bri Day); for DX access, use the Sales Operations ticket above.</td></tr>
+<tr><td>EMEA or APAC onboarding contacts</td><td>This guide is Americas-focused today. Ask your regional SDR leader or the Hotline.</td></tr>
+</tbody></table></div>
+<p><a href="#/tk/quick">Back to the quick reference &rarr;</a></p>
+</template>
 <template id="t-overview"><p class="lead">As a leader within Trimble’s SDR Organization, your direct involvement in your new hire's first few weeks is the strongest predictor of their long-term success.</p>
 <p>This guide is designed to remove the guesswork from your coaching routine, providing you with a consistent approach for every new hire. By establishing a unified standard of execution, we ensure that you, your new hires, and our paired Account Executives remain entirely on the same page, providing a seamless transition when our SDRs are finally cleared to hit the phones.</p>
 </template>
@@ -317,26 +471,26 @@ style="width:5.82813in;height:1.9753in" /></div>
 </div></div>
 <div class="step"><div class="sn">3</div><div class="sb">
 <h3>Send the pre-start email</h3>
-<p>Send it to their Trimble email <strong>and</strong> their personal email to prep for their first day. Fill in every <strong>[BRACKET]</strong>, then use the copy button.</p>
+<p>Send it to their Trimble email <strong>and</strong> their personal email to prep for their first day. Fill in every <span class="ph">[BRACKET]</span>, then use the copy button.</p>
 <div class="email" role="group" aria-label="Pre-start email template">
 <div class="em-bar"><span class="em-dot"></span><span class="em-dot"></span><span class="em-dot"></span><span class="em-title">New Message</span><button type="button" class="copybtn">Copy email</button></div>
 <div class="em-hd">
-<div class="em-row"><span class="em-k">To</span><span class="em-v">[NEW HIRE] – Trimble email; personal email</span></div>
+<div class="em-row"><span class="em-k">To</span><span class="em-v"><span class="ph">[NEW HIRE]</span> – Trimble email; personal email</span></div>
 <div class="em-row"><span class="em-k">Subject</span><span class="em-v em-subj">Welcome to the team! A few items before your first day</span></div>
 </div>
 <div class="em-body">
-<p>Hi, [NEW HIRE]!</p>
-<p>I hope you are having a wonderful [DAY], and we cannot wait for you to join the team on [DAY]. The team is excited to meet you!</p>
+<p>Hi, <span class="ph">[NEW HIRE]</span>!</p>
+<p>I hope you are having a wonderful <span class="ph">[DAY]</span>, and we cannot wait for you to join the team on <span class="ph">[DAY]</span>. The team is excited to meet you!</p>
 <p><strong>A few housekeeping items before your first day...</strong></p>
 <p><strong>AGENDA</strong></p>
-<p><strong>Start time:</strong><br>On [DAY], we will get started at [TIME] - I'll be inviting you to our 1:1 check-ins and internal meetings we have throughout the week every morning. Please make sure to look at Google Calendar and accept any calendar invites. The first day will just be a quick intro, making sure you'll have access to Gmail and are squared away for your orientation day.</p>
+<p><strong>Start time:</strong><br>On <span class="ph">[DAY]</span>, we will get started at <span class="ph">[TIME]</span> - I'll be inviting you to our 1:1 check-ins and internal meetings we have throughout the week every morning. Please make sure to look at Google Calendar and accept any calendar invites. The first day will just be a quick intro, making sure you'll have access to Gmail and are squared away for your orientation day.</p>
 <p><strong>Meetings (in Mountain Time):</strong><br>9:15-9:45 AM: IS New Hire Orientation<br>10:00-11:15 AM: New Hire Orientation with People Experience (PX)<br>11:30-12:00 PM: Intro to SDR Onboarding</p>
 <p>The rest of your time on Day 1 will be spent on Trimble trainings from the AECO SDR Onboarding Program in Trimble Learn (our Learning Management System), the Pre-Onboarding Self Assessment, and then we will catch up at the end of the day to see where you're at, and talk about our plan for the following day.</p>
 <p><strong>HOMEWORK</strong></p>
-<p>Please go into your Workday account and make sure you add your email address and a professional picture to your profile today. This triggers the automation in our system to assign you to your e-learnings in our Learning Management System, and you’ll be ready to hit the ground running on [DAY]. Also, be sure to add your <a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1jPwNXDxB_TTYhXB4Vzyi9uaKhjl3xzrkxnbuQbwZhpA/edit?slide=id.g13ff4f4887a_0_1858#slide=id.g13ff4f4887a_0_1858">SDR Team Bio to this deck</a> (request it using your Trimble email address)!</p>
-<p>I think that's it for now, but I'll ping you if there's anything I missed. Please let me know if you have any questions - my cell is [CELL #] and that may be the easiest way to reach me.</p>
-<p>Have a great weekend, and see you bright and early on [DAY]!</p>
-<p>Warm Regards,<br>[MANAGER NAME]</p>
+<p>Please go into your Workday account and make sure you add your email address and a professional picture to your profile today. This triggers the automation in our system to assign you to your e-learnings in our Learning Management System, and you’ll be ready to hit the ground running on <span class="ph">[DAY]</span>. Also, be sure to add your <a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1jPwNXDxB_TTYhXB4Vzyi9uaKhjl3xzrkxnbuQbwZhpA/edit?slide=id.g13ff4f4887a_0_1858#slide=id.g13ff4f4887a_0_1858">SDR Team Bio to this deck</a> (request it using your Trimble email address)!</p>
+<p>I think that's it for now, but I'll ping you if there's anything I missed. Please let me know if you have any questions - my cell is <span class="ph">[CELL #]</span> and that may be the easiest way to reach me.</p>
+<p>Have a great weekend, and see you bright and early on <span class="ph">[DAY]</span>!</p>
+<p>Warm Regards,<br><span class="ph">[MANAGER NAME]</span></p>
 </div>
 </div>
 </div></div>
@@ -12030,7 +12184,8 @@ const START=[
  ['day1','Day 1 Kickoff Checklist','Onboarding Checklist: Day 1 Kickoff'],
  ['time','Manager Time Management & Cohort Guidance'],
  ['exp','Experienced Hire – Advanced Application'],
- ['trans','Promotion Track: Inbound to Customer / New Logo','Inbound SDR Promotion Track: Onboarding for Customer & New Logo SDR Roles']
+ ['trans','Promotion Track: Inbound to Customer / New Logo','Inbound SDR Promotion Track: Onboarding for Customer & New Logo SDR Roles'],
+ ['struggle','If a New Hire Is Struggling']
 ];
 // To show the official Trimble logo, paste a data URI or file path (white/reversed version) here:
 const LOGO_SRC='images/trimble-logo.png';
@@ -12043,7 +12198,7 @@ const PAGES={};const ORDER=[];
 function add(id,p){PAGES[id]=p;ORDER.push(id)}
 const OVSUBS=[['journey','The Onboarding Journey','📅 The Onboarding Journey: An Overview'],['coaching','Daily Coaching Framework','Daily Coaching Framework'],['endweek','End-of-Week Feedback Protocol','End-of-Week Progress & Feedback Protocol'],['certs','Final Certifications & Assessments','🎓 Final Onboarding Certifications & Assessments'],['intro','Preparing for Intro Calls','📌 Preparing for Intro Calls with New SDR Hires']];
 const SID=k=>k==='overview'?'start/overview':['setup','day1'].includes(k)?'start/success/'+k:'start/apps/'+k;
-const SECS=[['success','Set Up for Success',['setup','day1'],"Everything to complete before and on your new SDR's first day."],['apps','Different Onboarding Applications',['time','exp','trans'],'Use these guides when onboarding differs from the standard path: managing a cohort, hiring an experienced rep, or promoting an Inbound SDR to a Customer or New Logo role.']];
+const SECS=[['success','Set Up for Success',['setup','day1'],"Everything to complete before and on your new SDR's first day."],['apps','Different Onboarding Applications',['time','exp','trans','struggle'],'Use these guides when onboarding differs from the standard path: managing a cohort, hiring an experienced rep, promoting an Inbound SDR to a Customer or New Logo role, or supporting a new hire who is struggling.']];
 START.forEach(([k,t,pt])=>{
  if(k==='overview'){add('start/overview',{title:t,group:'Get Started',parts:[{t:k}],crumb:'Get Started',subs:OVSUBS.map(x=>({key:x[0],label:x[1],title:x[1]}))});
   OVSUBS.forEach(x=>add('start/overview/'+x[0],{title:x[2],group:'Get Started',parts:[{t:'ov_'+x[0]}],crumb:'Onboarding Overview'}));}
@@ -12052,6 +12207,8 @@ START.forEach(([k,t,pt])=>{
   if(sec&&sec[2][0]===k)add('start/'+sec[0],{title:sec[1],group:'Get Started',crumb:'Get Started',parts:[{intro:sec[3]}],subs:sec[2].map(q=>{const e=START.find(z=>z[0]===q);return{key:q,label:e[1],title:e[1]}})});
   add(SID(k),{title:pt||t,group:'Get Started',parts:[{t:k}],crumb:sec[1]});}
 });
+const TOOLKIT=[['tk/quick','Manager Quick Reference','tk_quick','Timeline, pass marks and weekly rhythm on one page.','\u26A1'],['tk/contacts','Who to Contact','tk_contacts','The right team or person for access, enablement and escalations.','\u260E']];
+TOOLKIT.forEach(([id,t,tp])=>add(id,{title:t,group:'Manager Toolkit',crumb:'Manager Toolkit',parts:[{t:tp}]}));
 Object.keys(TRACKS).forEach(tr=>{
  add(tr,{title:TRACKS[tr].name+' SDR Onboarding Plan',track:tr,home:true,crumb:TRACKS[tr].name});
  const tn=TRACKS[tr].name;
@@ -12123,7 +12280,7 @@ function sidebar(cur){
  SECS.forEach(sc=>{const id='start/'+sc[0],op=OPENW[id]??(cur===id||cur.startsWith(id+'/'));
   h+='<div class="wk'+(op?' open':'')+'" data-w="'+id+'"><a class="navlink'+(cur===id?' on':'')+'" href="#/'+id+'">'+esc(sc[1])+'<span class="car2" data-car="1">▶</span></a><div class="wkids">';
   sc[2].forEach(k=>{const e=START.find(z=>z[0]===k);h+=link(SID(k),e[1],cur)});h+='</div></div>'});
- h+='<div class="grp">Teams</div>';
+ h+='<div class="grp">Manager Toolkit</div>';TOOLKIT.forEach(x=>{h+=link(x[0],x[1],cur)});h+='<div class="grp">Teams</div>';
  Object.keys(TRACKS).forEach(tr=>{
   const open=OPEN[tr]??(cur===tr||cur.startsWith(tr+'/'));
   h+='<div class="trk'+(open?' open':'')+'" style="--c:'+TRACKS[tr].color+'" data-tr="'+tr+'"><div class="th"><span class="dot"></span>'+TRACKS[tr].name+' SDR<span class="car">▶</span></div><div class="kids">';
@@ -12187,7 +12344,7 @@ function render(){
    }
   });
   wrapup(a);sideBySide(a);fixBoxes(a);roadmap(a);sections(a);lotables(a);vbank(a);tbold(a);boldfix(a);relabel(a);redflags(a);checklists(a,cur);
-  if(p.subs){const w=document.createElement('div');const SUBD={journey:'A week-by-week view of the full onboarding path.',coaching:'The daily rhythm for coaching, check-ins and feedback.',endweek:'How to run end-of-week progress reviews and give feedback.',certs:'The final evaluations a new hire must pass to be cleared for the phones.',intro:'What to cover on your first calls with a new SDR hire.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.'};w.innerHTML='<h2 class="hsec">'+(p.track?'In this week':'In this section')+'</h2><div class="hgrid">'+p.subs.filter(s=>!s.hide).map((s,i)=>'<a class="hcard'+(p.track?'':' st')+'"'+(p.track?' style="--c:'+TRACKS[p.track].color+'"':'')+' href="#/'+cur+'/'+s.key+'"><div class="num"'+(p.track?' style="background:'+TRACKS[p.track].color+';color:#fff"':'')+'>'+(i+1)+'</div><h3>'+esc(s.title)+(s.tag?' <span class="tag" style="margin-left:8px">'+s.tag+'</span>':'')+'</h3>'+(s.badge?'<p>'+esc(s.badge)+'</p>':(SUBD[s.key]?'<p>'+SUBD[s.key]+'</p>':''))+'<span class="go">Open</span></a>').join('')+'</div>';a.appendChild(w)}
+  if(p.subs){const w=document.createElement('div');const SUBD={journey:'A week-by-week view of the full onboarding path.',coaching:'The daily rhythm for coaching, check-ins and feedback.',endweek:'How to run end-of-week progress reviews and give feedback.',certs:'The final evaluations a new hire must pass to be cleared for the phones.',intro:'What to cover on your first calls with a new SDR hire.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.',struggle:'Spot problems early and know the retake and escalation steps.'};w.innerHTML='<h2 class="hsec">'+(p.track?'In this week':'In this section')+'</h2><div class="hgrid">'+p.subs.filter(s=>!s.hide).map((s,i)=>'<a class="hcard'+(p.track?'':' st')+'"'+(p.track?' style="--c:'+TRACKS[p.track].color+'"':'')+' href="#/'+cur+'/'+s.key+'"><div class="num"'+(p.track?' style="background:'+TRACKS[p.track].color+';color:#fff"':'')+'>'+(i+1)+'</div><h3>'+esc(s.title)+(s.tag?' <span class="tag" style="margin-left:8px">'+s.tag+'</span>':'')+'</h3>'+(s.badge?'<p>'+esc(s.badge)+'</p>':(SUBD[s.key]?'<p>'+SUBD[s.key]+'</p>':''))+'<span class="go">Open</span></a>').join('')+'</div>';a.appendChild(w)}
   if(a.querySelector('details.course')){const f=a.querySelector('details.course');const c=document.createElement('div');c.className='ctl';c.innerHTML='<button id="ea">Expand all</button><button id="ca">Collapse all</button>';f.parentNode.insertBefore(c,f);c.querySelector('#ea').onclick=()=>a.querySelectorAll('details.course').forEach(d=>d.open=true);c.querySelector('#ca').onclick=()=>a.querySelectorAll('details.course').forEach(d=>d.open=false)}
   a.insertAdjacentHTML('beforeend',footer(cur));
   const rc=a.querySelector('#rv');if(rc)rc.onchange=e=>{REV[cur]=e.target.checked;if(!e.target.checked)delete REV[cur];saveRev();sidebar(cur)};
@@ -12481,7 +12638,7 @@ function menuHtml(){
   if(k==='overview')h+=grp('#/start/overview',t,[['#/start/overview','Overview']].concat(OVSUBS.map(x=>['#/start/overview/'+x[0],x[1]])));
   });
  SECS.forEach(sc=>{h+=grp('',sc[1],[['#/start/'+sc[0],'Overview']].concat(sc[2].map(k=>['#/'+SID(k),START.find(z=>z[0]===k)[1]])))});
- h+='</div>';
+ h+='</div><div class="mcol"><h3>Manager Toolkit</h3>'+TOOLKIT.map(x=>'<a class="mlink" href="#/'+x[0]+'">'+esc(x[1])+'</a>').join('')+'</div>';
  Object.keys(TRACKS).forEach(tr=>{
   const t=TRACKS[tr];
   h+='<div class="mcol" style="--c:'+t.color+'"><h3>'+t.name+' SDR</h3><a class="mlink" href="#/'+tr+'">Team overview</a>';
@@ -12496,19 +12653,21 @@ function menuHtml(){
  return h+'</div>';
 }
 function homeHtml(){
- const SD={overview:'The four-week journey, daily coaching framework, and final certifications.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.'};
+ const SD={overview:'The four-week journey, daily coaching framework, and final certifications.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.',struggle:'Spot problems early and know the retake and escalation steps.'};
  let h='<div class="hero"><div class="eyebrow">Trimble AECO \u00b7 SDR Organization</div><h1>SDR Manager Onboarding Playbook</h1><p>As a leader within Trimble\u2019s SDR Organization, your direct involvement in your new hire\u2019s first few weeks is the strongest predictor of their long-term success. Choose your team to see the week-by-week plan.</p><div class="chips"><span class="chip">4 weeks</span><span class="chip">4 SDR tracks</span><span class="chip">Manager-led coaching</span></div></div>';
  h+='<h2 class="hsec">Your team</h2><p class="hsub">Pick the track your new SDR is joining.</p><div class="hgrid two">'+Object.keys(TRACKS).map(t=>'<a class="hcard" style="--c:'+TRACKS[t].color+'" href="#/'+t+'"><h3>'+TRACKS[t].name+' SDR</h3><p>'+TRACKS[t].desc+'</p><span class="go">View plan</span></a>').join('')+'</div>';
+ h+='<h2 class="hsec">Manager toolkit</h2><p class="hsub">Quick tools you will reach for most.</p><div class="hgrid">'+TOOLKIT.map(x=>'<a class="hcard tk" href="#/'+x[0]+'"><div class="num">'+x[4]+'</div><h3>'+esc(x[1])+'</h3><p>'+x[3]+'</p><span class="go">Open</span></a>').join('')+'</div>';
  h+='<h2 class="hsec">Get started</h2><p class="hsub">Shared guidance that applies to every team.</p><div class="hgrid">'+START.map(([k,t],i)=>'<a class="hcard st" href="#/'+SID(k)+'"><div class="num">'+(i+1)+'</div><h3>'+esc(t)+'</h3><p>'+(SD[k]||'')+'</p><span class="go">Open</span></a>').join('')+'</div>';
  return h;
 }
 function trackHome(tr){
  const t=TRACKS[tr];
- const SD={overview:'The four-week journey, daily coaching framework, and final certifications.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.'};
+ const SD={overview:'The four-week journey, daily coaching framework, and final certifications.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.',struggle:'Spot problems early and know the retake and escalation steps.'};
  let h='<div class="crumb"><span class="pill">'+t.name+' SDR</span></div><div class="hero" style="background:linear-gradient(120deg,#004f83 0%,'+t.color+' 100%)"><div class="eyebrow">Trimble AECO \u00b7 SDR Onboarding</div><h1>'+t.name+' SDR Onboarding Plan</h1><p>'+t.desc+'. Work through the four weeks in order; the shared Get Started guidance applies to every team.</p><div class="chips"><span class="chip">4 weeks</span><span class="chip">Manager-led coaching</span></div></div>';
  h+='<h2 class="hsec">Your four weeks</h2><div class="hgrid two">';
  ['w1','w2','w3','w4'].forEach((w,i)=>{const pg=PAGES[tr+'/'+w];h+='<a class="hcard" style="--c:'+t.color+'" href="#/'+tr+'/'+w+'"><div class="num" style="background:'+t.color+';color:#fff">'+(i+1)+'</div><h3>'+WEEKS[w].name+(pg.soon?' <span class="tag" style="margin-left:8px">Track training to come</span>':pg.partial?' <span class="tag" style="margin-left:8px">'+pg.partial+'</span>':'')+'</h3><p><b>'+WEEKS[w].sub+'</b></p><p style="margin-top:4px">'+WEEKS[w].blurb+'</p><span class="go">Open</span></a>'});
- h+='</div><h2 class="hsec">Get started</h2><p class="hsub">Shared guidance that applies to every team.</p><div class="hgrid">'+START.map(([k,x],i)=>'<a class="hcard st" href="#/'+SID(k)+'"><div class="num">'+(i+1)+'</div><h3>'+esc(x)+'</h3><p>'+(SD[k]||'')+'</p><span class="go">Open</span></a>').join('')+'</div>';
+ h+='</div><h2 class="hsec">Manager toolkit</h2><div class="hgrid">'+TOOLKIT.map(x=>'<a class="hcard tk" href="#/'+x[0]+'"><div class="num">'+x[4]+'</div><h3>'+esc(x[1])+'</h3><p>'+x[3]+'</p><span class="go">Open</span></a>').join('')+'</div>';
+ h+='<h2 class="hsec">Get started</h2><p class="hsub">Shared guidance that applies to every team.</p><div class="hgrid">'+START.map(([k,x],i)=>'<a class="hcard st" href="#/'+SID(k)+'"><div class="num">'+(i+1)+'</div><h3>'+esc(x)+'</h3><p>'+(SD[k]||'')+'</p><span class="go">Open</span></a>').join('')+'</div>';
  return h;
 }
 $('#menu').onclick=()=>$('#side').classList.toggle('show');
