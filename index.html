@@ -66,6 +66,33 @@ blockquote{margin:1em 0;padding:.6em 1em;border-left:4px solid var(--accent);bac
 .soon{border:2px dashed var(--accent);border-radius:12px;padding:28px;text-align:center;background:var(--bg);margin:1em 0 1.5em}
 .soon .big{font-size:1.3rem;font-weight:700;color:var(--accent)}
 .soon p{margin:.4em 0 0;color:var(--muted)}
+/* ---- Home page polish (Trimble Modus palette) ---- */
+.hero{position:relative;overflow:hidden;border-radius:14px;padding:34px 36px 30px;margin:0 0 8px;color:#fff;background:linear-gradient(120deg,#004f83 0%,#0063a3 62%,#0a7bc4 100%);border-bottom:5px solid var(--yellow)}
+.hero:after{content:"";position:absolute;right:-60px;top:-70px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero:before{content:"";position:absolute;right:70px;bottom:-110px;width:200px;height:200px;border-radius:50%;background:rgba(251,173,38,.16)}
+.hero .eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);margin:0 0 6px}
+article .hero h1{color:#fff;font-size:2rem;margin:0 0 .35em;position:relative;z-index:1}
+.hero p{color:rgba(255,255,255,.92);max-width:42rem;margin:0 0 16px;position:relative;z-index:1}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+.hero .chip{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:3px 13px;font-size:.8rem;font-weight:600}
+article h2.hsec{display:flex;align-items:center;gap:12px;border-top:0;padding-top:0;margin:1.9em 0 .2em;color:var(--blue);font-size:1.25rem}
+article h2.hsec:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
+article h2.hsec+.hgrid{margin-top:.9em}
+.hsub{color:var(--muted);font-size:.92rem;margin:0 0 .9em}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:0 0 .5em}
+.hcard{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:5px solid var(--c,var(--tblue));border-radius:12px;padding:18px 18px 14px;text-decoration:none!important;color:var(--ink)!important;box-shadow:0 1px 2px rgba(0,30,80,.05);transition:box-shadow .18s,transform .18s,border-color .18s}
+.hcard:hover{box-shadow:0 10px 24px rgba(0,50,100,.16);transform:translateY(-3px);border-color:var(--c,var(--tblue))}
+.hcard h3{margin:0 0 4px!important;font-size:1.1rem!important;color:var(--c,var(--blue))!important}
+.hcard p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.45}
+.hcard .go{margin-top:auto;padding-top:12px;font-size:.82rem;font-weight:700;color:var(--c,var(--tblue))}
+.hcard .go:after{content:"\2192";margin-left:6px;display:inline-block;transition:transform .18s}
+.hcard:hover .go:after{transform:translateX(4px)}
+.hcard .pill2{display:inline-block;align-self:flex-start;margin-top:10px;background:var(--bpale);color:var(--blue);border-radius:12px;padding:1px 10px;font-size:.74rem;font-weight:700}
+.hcard .num{width:30px;height:30px;border-radius:50%;background:var(--bpale);color:var(--blue);font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.hcard.st{border-top-color:var(--line)}.hcard.st:hover{border-color:var(--tblue);border-top-color:var(--yellow)}
+.hcard.st:hover .num{background:var(--tblue);color:#fff}
+.hgrid.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:600px){.hgrid.two{grid-template-columns:1fr}.hero{padding:24px 20px}article .hero h1{font-size:1.5rem}}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:1.2em 0}
 .card{display:block;border:1px solid var(--line);border-left:5px solid var(--c,var(--blue));border-radius:10px;padding:14px 16px;text-decoration:none!important;color:var(--ink)!important;background:#fff;transition:box-shadow .15s,transform .15s}
 .card:hover{box-shadow:0 4px 14px rgba(0,30,80,.12);transform:translateY(-1px)}
@@ -198,12 +225,30 @@ li.asg .asg-note{background:#fff6e5;border-left:4px solid #fbad26;border-radius:
 .email .em-bar{position:relative}.copybtn{margin-left:auto;border:1px solid #cbcdd6;background:#fff;color:var(--blue);font-weight:600;font-size:.78rem;padding:4px 12px;border-radius:6px;cursor:pointer}.copybtn:hover{background:#e3eef7}
 
 .whobar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:.2em 0 1em}.whotag{font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--blue);color:#fff;border-radius:12px;padding:3px 12px}.whotag.alt{background:#fbad26;color:#252a2e}.whotxt{font-size:.92rem;color:var(--ink)}
-.lead{font-size:1.05rem;color:var(--ink)}
+.lead{font-size:1.1rem;color:var(--ink);border-left:4px solid var(--yellow);background:var(--bpale);padding:12px 18px;border-radius:0 10px 10px 0;margin:0 0 1.1em}
 .ovbar{display:flex;gap:8px;margin:1em 0 .4em}.ovbar button{border:1px solid var(--line);background:#fff;color:var(--blue);font-weight:600;font-size:.8rem;padding:5px 12px;border-radius:6px;cursor:pointer}.ovbar button:hover{background:#e3eef7}
 .ovgrid{display:grid;gap:12px;margin:.8em 0 1em}.ovgrid.three{grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}.ovgrid.two{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .ovcard{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:12px 16px;background:#fff}
 .ovcard h4{margin:.1em 0 .4em!important;font-size:1rem;color:var(--ink)}.ovcard p{margin:.3em 0 0;font-size:.92rem}
 .ovcard{position:relative}.ovsoon{position:absolute;top:10px;right:12px;background:#fbad26;color:#252a2e;font-size:.7rem;font-weight:700;border-radius:10px;padding:2px 10px}
+.ovgrid.chats .ovcard{padding:8px 12px}.ovgrid.chats .ovcard h4{font-size:.85rem}.ovgrid.chats .ovcard p{font-size:.78rem;line-height:1.4}.ovgrid.chats .ovk{font-size:.66rem}
+/* ---- Journey page: calmer layout ---- */
+.jr>p:first-child{font-size:1.05rem;color:var(--muted);margin-bottom:1.4em}
+.jr .ovgrid.three{grid-template-columns:1fr;gap:0;margin:.4em 0 1.6em 8px;border-left:3px solid var(--line)}
+.jr .ovgrid.three .ovcard{border:0;border-radius:0;background:none;padding:14px 0 18px 30px;display:grid;grid-template-columns:104px 1fr;column-gap:18px;align-items:start}
+.jr .ovgrid.three .ovcard:before{content:"";position:absolute;left:-10px;top:19px;width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--tblue)}
+.jr .ovgrid.three .ovcard:nth-child(3):before{border-color:var(--yellow)}
+.jr .ovgrid.three .ovk{grid-row:1/3;display:inline-block;margin:2px 0 0;background:var(--bpale);color:var(--blue);border-radius:14px;padding:3px 12px;text-align:center;justify-self:start;white-space:nowrap}
+.jr .ovgrid.three .ovcard h4{margin:0 0 .25em!important;font-size:1.05rem;color:var(--blue)}
+.jr .ovgrid.three .ovcard p{color:var(--muted);font-size:.93rem;line-height:1.6}
+.jr .ovgrid.two{gap:10px 28px;margin:.6em 0 1.6em}
+.jr .ovgrid.two .ovcard{border:0;border-top:0;border-left:4px solid var(--blue);border-radius:0;background:none;padding:2px 0 2px 16px}
+.jr .ovgrid.two .ovcard.trk-in{border-left-color:#0063a3}.jr .ovgrid.two .ovcard.trk-cu{border-left-color:#2f7d32}.jr .ovgrid.two .ovcard.trk-ou{border-left-color:#a65f00}.jr .ovgrid.two .ovcard.trk-op{border-left-color:#6b4aa0}
+.jr .ovgrid.two .ovcard h4{font-size:1rem;margin-bottom:.3em!important}
+.jr .ovgrid.two .ovcard p{color:var(--muted);font-size:.9rem;line-height:1.55}
+.jr .ovsoon{position:absolute;top:0;right:0;font-size:.66rem;padding:1px 9px}
+.jr h3{margin-top:2em}
+@media(max-width:700px){.jr .ovgrid.three .ovcard{grid-template-columns:1fr}.jr .ovgrid.three .ovk{grid-row:auto;margin-bottom:6px}}
 .ovk{font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:.2em}
 .ovcard.trk-in{border-top-color:#0063a3}.ovcard.trk-cu{border-top-color:#2f7d32}.ovcard.trk-ou{border-top-color:#a65f00}.ovcard.trk-op{border-top-color:#6b4aa0}
 .trk-in .ovk{color:#0063a3}.trk-cu .ovk{color:#2f7d32}.trk-ou .ovk{color:#a65f00}.trk-op .ovk{color:#6b4aa0}
@@ -6193,6 +6238,7 @@ Roleplaying Guide</u></a></p>
 </ul>
 </template>
 <template id="t-ov_journey">
+<div class="jr">
 <p>Our onboarding architecture spans a structured 3 to 4 week sprint designed to build foundational alignment, technical execution, and live conversational agility.</p>
 <div class="ovgrid three">
 <div class="ovcard"><div class="ovk">Week 1</div><h4>Foundations &amp; Industry Context</h4><p>Focuses on the AECO landscape, understanding Trimble's core value proposition, mapping buyer personas, breaking down our industry pillars, learning about the SDR role, and where they sit in the organization at Trimble.</p></div>
@@ -6212,6 +6258,7 @@ Roleplaying Guide</u></a></p>
 <h3>Additional Resources</h3>
 <p>For deep dives into standard operating procedures, current platform configuration videos, systemic routing tables, and updated email templates, navigate to our internal hub:</p>
 <a class="ovlink wide" href="https://confluence.trimble.tools/spaces/ASSE/pages/1216022198/SDR+Onboarding+Hub"><span>🔗 Master Onboarding Resource Space</span>Trimble Global SDR Enablement Confluence Page</a>
+</div>
 </template>
 <template id="t-ov_certs">
 <p>Onboarding concludes with a rigorous, practical verification track. To be cleared for production routing, every new hire must successfully pass two final practical evaluations.</p>
@@ -6223,6 +6270,13 @@ Roleplaying Guide</u></a></p>
 <div class="note warn"><strong>Manager Action:</strong> Immediately following Week 1 evaluations, managers must submit direct feedback to Sales Enablement regarding the SDR's progress, readiness, and any outstanding tech access issues.</div>
 <h3>Week 3: Lead Conversion &amp; Sequencing Workflow</h3>
 <p>A live end-to-end system test verifying lead creation, Gong flow enrollment, discovery tracking, and Salesforce conversion mechanics.</p>
+<div class="ovgrid two">
+<a class="ovlink" target="_blank" rel="noopener" href="https://drive.google.com/file/d/13KOKnlLPVCWxxEWrTdIZ7WfDhW3_nFJN/view"><span>📋 Instructions</span>SDR Onboarding Certification Checkpoint: Lead Conversion &amp; Sequencing Workflow</a>
+<a class="ovlink" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1y0XESFwBnSHcG608gmGR5DjZb0f6DA8iViRFDM6EHZc/edit?gid=0#gid=0"><span>📊 Rubric</span>SDR OB Certification - Lead Conversion &amp; Sequencing Workflow</a>
+</div>
+<h4>What the rubric scores</h4>
+<div class="tw"><table><thead><tr><th>Rubric section</th><th>Points</th></tr></thead><tbody><tr><td>Verbal Defense of Lead Creation</td><td>5</td></tr><tr><td>Conflict Check Protocol</td><td>15</td></tr><tr><td>Salesforce Lead Sourcing &amp; Management</td><td>10</td></tr><tr><td>Gong Flow Execution</td><td>10</td></tr><tr><td>Verbal Defense of Lead Qualification</td><td>20</td></tr><tr><td>Lead Conversion Mechanics</td><td>20</td></tr><tr><td>Opportunity Setup &amp; AE Handoff Notes</td><td>25</td></tr><tr><td>Bonus: Account Upgrade Process</td><td>+10</td></tr></tbody></table></div>
+<p>The rubric also includes a Scoring Justification Guide that describes what each score level looks like for every line item.</p>
 <h3>Week 4: Roleplay Certification</h3>
 <p>A live conversational agility test evaluating a rep's ability to apply the 4-step resolution model and execute co-existence pivots under pressure.</p>
 <div class="tw"><table><thead><tr><th>Team</th><th>Assessment</th></tr></thead><tbody>
@@ -6292,7 +6346,7 @@ Roleplaying Guide</u></a></p>
 <li><strong>Curate the cool stuff:</strong> add pictures of their hobbies, family, pets, sports teams, or anything else they want to share with the team.</li>
 <li><strong>Join the master deck:</strong> add the completed slide to the main presentation.</li>
 </ul></li>
-<li><strong>Team Communication Setup:</strong> Add them to all relevant team communication channels in Google Chat and add them to the <a target="_blank" rel="noopener" href="https://groups.google.com/a/trimble.com/g/sdr-americas-ug/members">Americas SDR email distribution list</a>.</li>
+<li><strong>Team Communication Setup:</strong> Add them to all relevant team communication channels in Google Chat and add them to the <a target="_blank" rel="noopener" href="https://groups.google.com/a/trimble.com/g/sdr-americas-ug/members">Americas SDR email distribution list</a> and the <a target="_blank" rel="noopener" href="https://groups.google.com/a/trimble.com/g/global-sdr-ug/members">Global SDR email distribution list</a>.<div class="ovgrid three chats"><div class="ovcard"><div class="ovk">Google Chat</div><h4><a target="_blank" rel="noopener" href="https://chat.google.com/room/AAQAXfcUzKA?cls=0">AECO SDR Community Chat</a></h4><p>Team-wide space for connection, announcements, and day-to-day SDR conversation.</p></div><div class="ovcard"><div class="ovk">Google Chat</div><h4><a target="_blank" rel="noopener" href="https://chat.google.com/room/AAQAlMIS6Co?cls=0">AECO SDR Questions Hotline</a></h4><p>Where SDRs go for quick answers to process, tooling, and routing questions.</p></div><div class="ovcard"><div class="ovk">Google Chat</div><h4><a target="_blank" rel="noopener" href="https://chat.google.com/room/AAAAcomsw6o?cls=0">Trimble AECO Sales Chat</a></h4><p>The broader AECO sales space that keeps SDRs connected with their paired AEs and the wider sales org.</p></div></div><p>Also add them to any other chats relevant to their region, segment, or sales motion (for example, their pod or AE-pairing chats).</p></li>
 <li><strong>SDR Mentor Pairing:</strong> Introduce them directly to their assigned SDR team mentor for peer support.</li>
 <li><strong>Onboarding Document Organization:</strong> Create folder for your SDR inside of the <a target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/11U7ZgSEIYM09WCAnRuWYquaYsxsthPNR?usp=drive_link">New Hire OB - Tracking &amp; Assignments</a> and share it with them. This is where their tracking sheet (explained below), assignments for your review, and assessment information will be housed. Naming convention for folder: <strong>LastName_FirstName</strong></li>
 <li><strong>Onboarding Tracking Sheet Setup:</strong> Create a copy of the <strong>SDR Onboarding Tracking Sheet</strong> to map out their journey <em>(select the appropriate tracking sheet below)</em>. Ensure it is saved in their newly created folder in <a target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/11U7ZgSEIYM09WCAnRuWYquaYsxsthPNR?usp=drive_link">New Hire OB - Tracking &amp; Assignments</a> and pinned to your 1:1 Google Chat. Keeping it in a shared space gives you both daily, real-time visibility into milestone completions, activity scores, and practical drill logs so everyone stays aligned.</li>
@@ -12009,7 +12063,7 @@ Object.keys(TRACKS).forEach(tr=>{
   {key:'m3',label:'SDR Execution',title:'Module 3: SDR Execution: From Prospect to Pipeline',parts:[{t:'w1_m3'}]},
   {key:'m4',label:'Sales Org & Territory Assignment',title:'Module 4: Structure of the Sales Organization at Trimble',parts:[{t:'w1_m4'},{h:'Day 4 · Manager Checkpoint: '+tn+' Track'},tr==='ops'?{soon:tn+' Track · Day 4 Manager Checkpoint'}:{t:'v_'+tr}]},
   {key:'cap',label:'Week 1 Capstone & AE Sign-Off',title:'Week 1 Capstone: Manager Checkpoint & AE Sign-Off',parts:[{t:'w1_cap'}]}];
- add(tr+'/w1',{title:'Week 1 · '+WEEKS.w1.sub,track:tr,week:'w1',crumb:tn,subs:w1subs,parts:[{intro:'Week 1 builds foundations and industry context. The Day 4 checkpoint (in Module 4) is specific to the '+tn+' team.'}]});
+ add(tr+'/w1',{title:'Week 1 · '+WEEKS.w1.sub,track:tr,week:'w1',crumb:tn,subs:w1subs,parts:[{intro:'Week 1 builds foundations and industry context.'}]});
  w1subs.forEach(s=>add(tr+'/w1/'+s.key,{title:s.title,track:tr,week:'w1',crumb:tn+' · Week 1',badge:s.badge,banner:s.banner,parts:s.parts,sub:true}));
  const w2subs=[
   {key:'ov',label:'Manager Overview',title:'Week 2 Manager Overview: Systems, Pipeline Execution & Tool Mastery',parts:[{t:'w2_ov'}]},
@@ -12093,7 +12147,8 @@ document.querySelectorAll('.wk>.navlink').forEach(e=>e.addEventListener('click',
 function link(id,t,cur,tag){return '<a class="navlink'+(id===cur?' on':'')+'" href="#/'+id+'">'+esc(t)+(tag?'<span class="tag">'+tag+'</span>':'')+(REV[id]?'<span class="chk">✓</span>':'')+'</a>'}
 // ---- search
 let IDX=null;
-function buildIdx(){IDX=ORDER.map(id=>{const p=PAGES[id];let txt='';(p.parts||[]).forEach(x=>{if(x.t&&T(x.t))txt+=' '+T(x.t).content.textContent});return{id,title:p.title,crumb:p.crumb||'',txt:txt.replace(/\s+/g,' ')}})}
+function stripAE(frag){frag.querySelectorAll('li').forEach(li=>{const c=li.firstElementChild;if(c&&c.tagName==='P'&&/^\s*AE Assignment/.test(c.textContent))li.remove()});return frag}
+function buildIdx(){IDX=ORDER.map(id=>{const p=PAGES[id];let txt='';(p.parts||[]).forEach(x=>{if(x.t&&T(x.t))txt+=' '+(x.t==='w1_ov'&&/^inbound\//.test(id)?stripAE(T(x.t).content.cloneNode(true)):T(x.t).content).textContent});return{id,title:p.title,crumb:p.crumb||'',txt:txt.replace(/\s+/g,' ')}})}
 function search(q){
  const box=$('#sres'),nav=$('#nav');q=q.trim();
  if(q.length<2){box.innerHTML='';nav.style.display='';return}
@@ -12128,11 +12183,11 @@ function render(){
    else if(x.soon){const d=document.createElement('div');d.className='soon';d.innerHTML='<div class="big">🚧 To come</div><p><b>'+esc(x.soon)+'</b></p><p>This training has not been built yet. When it is ready it will appear here.</p>';a.appendChild(d)}
    else if(x.t&&T(x.t)){
     if(x.details){const d=document.createElement('details');d.className='course';const s=document.createElement('summary');s.innerHTML='<span>'+esc(x.details)+'</span>'+(x.badge?'<span class="bd">'+esc(x.badge)+'</span>':'');d.appendChild(s);const c=document.createElement('div');c.className='dc';c.appendChild(T(x.t).content.cloneNode(true));d.appendChild(c);a.appendChild(d)}
-    else{const d=document.createElement('div');d.appendChild(T(x.t).content.cloneNode(true));a.appendChild(d)}
+    else{const d=document.createElement('div');{const fr=T(x.t).content.cloneNode(true);d.appendChild(x.t==='w1_ov'&&/^inbound\//.test(cur)?stripAE(fr):fr)};a.appendChild(d)}
    }
   });
   wrapup(a);sideBySide(a);fixBoxes(a);roadmap(a);sections(a);lotables(a);vbank(a);tbold(a);boldfix(a);relabel(a);redflags(a);checklists(a,cur);
-  if(p.subs){const w=document.createElement('div');w.innerHTML='<h2>'+(p.track?'In this week':'In this section')+'</h2><div class="cards">'+p.subs.filter(s=>!s.hide).map(s=>'<a class="card" style="--c:'+(p.track?TRACKS[p.track].color:'#0063a3')+'" href="#/'+cur+'/'+s.key+'"><h3>'+esc(s.title)+(s.tag?' <span class="tag" style="float:right">'+s.tag+'</span>':'')+'</h3>'+(s.badge?'<p>'+esc(s.badge)+'</p>':'')+'</a>').join('')+'</div>';a.appendChild(w)}
+  if(p.subs){const w=document.createElement('div');const SUBD={journey:'A week-by-week view of the full onboarding path.',coaching:'The daily rhythm for coaching, check-ins and feedback.',endweek:'How to run end-of-week progress reviews and give feedback.',certs:'The final evaluations a new hire must pass to be cleared for the phones.',intro:'What to cover on your first calls with a new SDR hire.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.'};w.innerHTML='<h2 class="hsec">'+(p.track?'In this week':'In this section')+'</h2><div class="hgrid">'+p.subs.filter(s=>!s.hide).map((s,i)=>'<a class="hcard'+(p.track?'':' st')+'"'+(p.track?' style="--c:'+TRACKS[p.track].color+'"':'')+' href="#/'+cur+'/'+s.key+'"><div class="num"'+(p.track?' style="background:'+TRACKS[p.track].color+';color:#fff"':'')+'>'+(i+1)+'</div><h3>'+esc(s.title)+(s.tag?' <span class="tag" style="margin-left:8px">'+s.tag+'</span>':'')+'</h3>'+(s.badge?'<p>'+esc(s.badge)+'</p>':(SUBD[s.key]?'<p>'+SUBD[s.key]+'</p>':''))+'<span class="go">Open</span></a>').join('')+'</div>';a.appendChild(w)}
   if(a.querySelector('details.course')){const f=a.querySelector('details.course');const c=document.createElement('div');c.className='ctl';c.innerHTML='<button id="ea">Expand all</button><button id="ca">Collapse all</button>';f.parentNode.insertBefore(c,f);c.querySelector('#ea').onclick=()=>a.querySelectorAll('details.course').forEach(d=>d.open=true);c.querySelector('#ca').onclick=()=>a.querySelectorAll('details.course').forEach(d=>d.open=false)}
   a.insertAdjacentHTML('beforeend',footer(cur));
   const rc=a.querySelector('#rv');if(rc)rc.onchange=e=>{REV[cur]=e.target.checked;if(!e.target.checked)delete REV[cur];saveRev();sidebar(cur)};
@@ -12441,16 +12496,19 @@ function menuHtml(){
  return h+'</div>';
 }
 function homeHtml(){
- let h='<h1>SDR Manager Onboarding Playbook</h1><p>As a leader within Trimble’s SDR Organization, your direct involvement in your new hire’s first few weeks is the strongest predictor of their long-term success. Choose your team to see the week-by-week plan.</p>';
- h+='<h2>Your team</h2><div class="cards">'+Object.keys(TRACKS).map(t=>'<a class="card" style="--c:'+TRACKS[t].color+'" href="#/'+t+'"><h3>'+TRACKS[t].name+' SDR</h3><p>'+TRACKS[t].desc+'</p><p style="margin-top:6px">Weeks 1–4</p></a>').join('')+'</div>';
- h+='<h2>Get started</h2><div class="cards">'+START.map(([k,t])=>'<a class="card" href="#/'+SID(k)+'"><h3>'+esc(t)+'</h3></a>').join('')+'</div>';
+ const SD={overview:'The four-week journey, daily coaching framework, and final certifications.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.'};
+ let h='<div class="hero"><div class="eyebrow">Trimble AECO \u00b7 SDR Organization</div><h1>SDR Manager Onboarding Playbook</h1><p>As a leader within Trimble\u2019s SDR Organization, your direct involvement in your new hire\u2019s first few weeks is the strongest predictor of their long-term success. Choose your team to see the week-by-week plan.</p><div class="chips"><span class="chip">4 weeks</span><span class="chip">4 SDR tracks</span><span class="chip">Manager-led coaching</span></div></div>';
+ h+='<h2 class="hsec">Your team</h2><p class="hsub">Pick the track your new SDR is joining.</p><div class="hgrid two">'+Object.keys(TRACKS).map(t=>'<a class="hcard" style="--c:'+TRACKS[t].color+'" href="#/'+t+'"><h3>'+TRACKS[t].name+' SDR</h3><p>'+TRACKS[t].desc+'</p><span class="go">View plan</span></a>').join('')+'</div>';
+ h+='<h2 class="hsec">Get started</h2><p class="hsub">Shared guidance that applies to every team.</p><div class="hgrid">'+START.map(([k,t],i)=>'<a class="hcard st" href="#/'+SID(k)+'"><div class="num">'+(i+1)+'</div><h3>'+esc(t)+'</h3><p>'+(SD[k]||'')+'</p><span class="go">Open</span></a>').join('')+'</div>';
  return h;
 }
 function trackHome(tr){
  const t=TRACKS[tr];
- let h='<div class="crumb"><span class="pill">'+t.name+' SDR</span></div><h1>'+t.name+' SDR Onboarding Plan</h1><p>'+t.desc+'. Work through the four weeks in order; the shared Get Started guidance applies to every team.</p><div class="cards">';
- ['w1','w2','w3','w4'].forEach(w=>{const pg=PAGES[tr+'/'+w];h+='<a class="card" style="--c:'+t.color+'" href="#/'+tr+'/'+w+'"><h3>'+WEEKS[w].name+(pg.soon?' <span class="tag" style="float:right">Track training to come</span>':pg.partial?' <span class="tag" style="float:right">'+pg.partial+'</span>':'')+'</h3><p><b>'+WEEKS[w].sub+'</b></p><p>'+WEEKS[w].blurb+'</p></a>'});
- h+='</div><h2>Get started</h2><div class="cards">'+START.map(([k,x])=>'<a class="card" href="#/'+SID(k)+'"><h3>'+esc(x)+'</h3></a>').join('')+'</div>';
+ const SD={overview:'The four-week journey, daily coaching framework, and final certifications.',setup:'Everything to prepare before your new SDR\u2019s first day.',day1:'Your checklist for kickoff day, from workspace to first 1:1.',time:'Managing a cohort and balancing your time across new hires.',exp:'An adjusted path for experienced hires.',trans:'For Inbound SDRs moving into Customer or New Logo roles.'};
+ let h='<div class="crumb"><span class="pill">'+t.name+' SDR</span></div><div class="hero" style="background:linear-gradient(120deg,#004f83 0%,'+t.color+' 100%)"><div class="eyebrow">Trimble AECO \u00b7 SDR Onboarding</div><h1>'+t.name+' SDR Onboarding Plan</h1><p>'+t.desc+'. Work through the four weeks in order; the shared Get Started guidance applies to every team.</p><div class="chips"><span class="chip">4 weeks</span><span class="chip">Manager-led coaching</span></div></div>';
+ h+='<h2 class="hsec">Your four weeks</h2><div class="hgrid two">';
+ ['w1','w2','w3','w4'].forEach((w,i)=>{const pg=PAGES[tr+'/'+w];h+='<a class="hcard" style="--c:'+t.color+'" href="#/'+tr+'/'+w+'"><div class="num" style="background:'+t.color+';color:#fff">'+(i+1)+'</div><h3>'+WEEKS[w].name+(pg.soon?' <span class="tag" style="margin-left:8px">Track training to come</span>':pg.partial?' <span class="tag" style="margin-left:8px">'+pg.partial+'</span>':'')+'</h3><p><b>'+WEEKS[w].sub+'</b></p><p style="margin-top:4px">'+WEEKS[w].blurb+'</p><span class="go">Open</span></a>'});
+ h+='</div><h2 class="hsec">Get started</h2><p class="hsub">Shared guidance that applies to every team.</p><div class="hgrid">'+START.map(([k,x],i)=>'<a class="hcard st" href="#/'+SID(k)+'"><div class="num">'+(i+1)+'</div><h3>'+esc(x)+'</h3><p>'+(SD[k]||'')+'</p><span class="go">Open</span></a>').join('')+'</div>';
  return h;
 }
 $('#menu').onclick=()=>$('#side').classList.toggle('show');
