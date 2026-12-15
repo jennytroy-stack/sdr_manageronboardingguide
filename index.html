@@ -12283,7 +12283,7 @@ function sidebar(cur){
  h+='<div class="grp">Manager Toolkit</div>';TOOLKIT.forEach(x=>{h+=link(x[0],x[1],cur)});h+='<div class="grp">Teams</div>';
  Object.keys(TRACKS).forEach(tr=>{
   const open=OPEN[tr]??(cur===tr||cur.startsWith(tr+'/'));
-  h+='<div class="trk'+(open?' open':'')+'" style="--c:'+TRACKS[tr].color+'" data-tr="'+tr+'"><div class="th"><span class="dot"></span>'+TRACKS[tr].name+' SDR<span class="car">▶</span></div><div class="kids">';
+  h+='<div class="trk'+(open?' open':'')+'" style="--c:'+TRACKS[tr].color+'" data-tr="'+tr+'"><div class="th"><span class="dot"></span>'+TRACKS[tr].name+' SDR'+(['customer','ops'].includes(tr)?'<span class="tag" style="margin-left:8px">Coming soon</span>':'')+'<span class="car">▶</span></div><div class="kids">';
   h+=link(tr,'Team overview',cur);
   ['w1','w2','w3','w4'].forEach(w=>{const id=tr+'/'+w,pg=PAGES[id];
    const lab=WEEKS[w].name+' · '+WEEKS[w].sub.split(' & ')[0];
